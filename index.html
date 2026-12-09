@@ -1,0 +1,2243 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <title>SATMathly | Digital SAT Math Platform</title>
+    <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:JetBrains Mono,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0}.bottom-5{bottom:1.25rem}.left-0{left:0}.right-5{right:1.25rem}.right-6{right:1.5rem}.top-0{top:0}.top-20{top:5rem}.z-20{z-index:20}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-7{margin-bottom:1.75rem}.ml-1{margin-left:.25rem}.mr-1{margin-right:.25rem}.mr-2{margin-right:.5rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.block{display:block}.flex{display:flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-1{height:.25rem}.h-11{height:2.75rem}.h-16{height:4rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.h-screen{height:100vh}.max-h-\[540px\]{max-height:540px}.max-h-\[90vh\]{max-height:90vh}.min-h-\[430px\]{min-height:430px}.min-h-\[44px\]{min-height:44px}.min-h-\[48px\]{min-height:48px}.min-h-\[64px\]{min-height:64px}.min-h-screen{min-height:100vh}.w-11{width:2.75rem}.w-12{width:3rem}.w-2\.5{width:.625rem}.w-20{width:5rem}.w-64{width:16rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-6xl{max-width:72rem}.max-w-lg{max-width:32rem}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.flex-shrink{flex-shrink:1}.shrink-0{flex-shrink:0}.flex-grow,.grow{flex-grow:1}.-translate-x-full{--tw-translate-x:-100%;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-move{cursor:move}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.resize{resize:both}.list-none{list-style-type:none}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-x-2\.5{-moz-column-gap:.625rem;column-gap:.625rem}.space-x-0\.5>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.125rem*var(--tw-space-x-reverse));margin-left:calc(.125rem*(1 - var(--tw-space-x-reverse)))}.space-x-1\.5>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.375rem*var(--tw-space-x-reverse));margin-left:calc(.375rem*(1 - var(--tw-space-x-reverse)))}.space-x-2>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.5rem*var(--tw-space-x-reverse));margin-left:calc(.5rem*(1 - var(--tw-space-x-reverse)))}.space-x-2\.5>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.625rem*var(--tw-space-x-reverse));margin-left:calc(.625rem*(1 - var(--tw-space-x-reverse)))}.space-x-3>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.75rem*var(--tw-space-x-reverse));margin-left:calc(.75rem*(1 - var(--tw-space-x-reverse)))}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-navy-800>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(29 26 69/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.whitespace-pre-line{white-space:pre-line}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.rounded-t-2xl{border-top-left-radius:1rem;border-top-right-radius:1rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l-4{border-left-width:4px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36/var(--tw-border-opacity,1))}.border-amber-500\/20{border-color:rgba(245,158,11,.2)}.border-emerald-400{--tw-border-opacity:1;border-color:rgb(52 211 153/var(--tw-border-opacity,1))}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.border-emerald-500\/20{border-color:rgba(16,185,129,.2)}.border-lilac-500{--tw-border-opacity:1;border-color:rgb(139 124 246/var(--tw-border-opacity,1))}.border-lilac-500\/40{border-color:rgba(139,124,246,.4)}.border-navy-700{--tw-border-opacity:1;border-color:rgb(46 41 105/var(--tw-border-opacity,1))}.border-navy-700\/80{border-color:rgba(46,41,105,.8)}.border-navy-800{--tw-border-opacity:1;border-color:rgb(29 26 69/var(--tw-border-opacity,1))}.border-rose-400{--tw-border-opacity:1;border-color:rgb(251 113 133/var(--tw-border-opacity,1))}.border-rose-500{--tw-border-opacity:1;border-color:rgb(244 63 94/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-500\/10{background-color:rgba(245,158,11,.1)}.bg-amber-500\/20{background-color:rgba(245,158,11,.2)}.bg-black\/60{background-color:rgba(0,0,0,.6)}.bg-black\/70{background-color:rgba(0,0,0,.7)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153/var(--tw-bg-opacity,1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-emerald-500\/10{background-color:rgba(16,185,129,.1)}.bg-emerald-500\/15{background-color:rgba(16,185,129,.15)}.bg-emerald-500\/20{background-color:rgba(16,185,129,.2)}.bg-gold-400{--tw-bg-opacity:1;background-color:rgb(255 202 40/var(--tw-bg-opacity,1))}.bg-lilac-500{--tw-bg-opacity:1;background-color:rgb(139 124 246/var(--tw-bg-opacity,1))}.bg-lilac-500\/15{background-color:rgba(139,124,246,.15)}.bg-lilac-500\/20{background-color:rgba(139,124,246,.2)}.bg-navy-700{--tw-bg-opacity:1;background-color:rgb(46 41 105/var(--tw-bg-opacity,1))}.bg-navy-750{--tw-bg-opacity:1;background-color:rgb(37 33 87/var(--tw-bg-opacity,1))}.bg-navy-800{--tw-bg-opacity:1;background-color:rgb(29 26 69/var(--tw-bg-opacity,1))}.bg-navy-850{--tw-bg-opacity:1;background-color:rgb(22 20 54/var(--tw-bg-opacity,1))}.bg-navy-900{--tw-bg-opacity:1;background-color:rgb(16 15 41/var(--tw-bg-opacity,1))}.bg-navy-900\/40{background-color:rgba(16,15,41,.4)}.bg-navy-900\/95{background-color:rgba(16,15,41,.95)}.bg-navy-950{--tw-bg-opacity:1;background-color:rgb(11 10 28/var(--tw-bg-opacity,1))}.bg-navy-950\/70{background-color:rgba(11,10,28,.7)}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94/var(--tw-bg-opacity,1))}.bg-rose-500\/15{background-color:rgba(244,63,94,.15)}.bg-rose-500\/20{background-color:rgba(244,63,94,.2)}.bg-sky-400{--tw-bg-opacity:1;background-color:rgb(56 189 248/var(--tw-bg-opacity,1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-violet-400{--tw-bg-opacity:1;background-color:rgb(167 139 250/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.from-navy-850{--tw-gradient-from:#161436 var(--tw-gradient-from-position);--tw-gradient-to:rgba(22,20,54,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.to-navy-900{--tw-gradient-to:#100f29 var(--tw-gradient-to-position)}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-4{padding-top:1rem}.pb-4,.py-4{padding-bottom:1rem}.pt-2{padding-top:.5rem}.pt-3{padding-top:.75rem}.text-left{text-align:left}.text-right{text-align:right}.font-mono{font-family:JetBrains Mono,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.tracking-widest{letter-spacing:.1em}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138/var(--tw-text-opacity,1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36/var(--tw-text-opacity,1))}.text-cyan-400{--tw-text-opacity:1;color:rgb(34 211 238/var(--tw-text-opacity,1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.text-gold-400{--tw-text-opacity:1;color:rgb(255 202 40/var(--tw-text-opacity,1))}.text-indigo-300{--tw-text-opacity:1;color:rgb(165 180 252/var(--tw-text-opacity,1))}.text-lilac-500{--tw-text-opacity:1;color:rgb(139 124 246/var(--tw-text-opacity,1))}.text-navy-950{--tw-text-opacity:1;color:rgb(11 10 28/var(--tw-text-opacity,1))}.text-orange-400{--tw-text-opacity:1;color:rgb(251 146 60/var(--tw-text-opacity,1))}.text-orange-500{--tw-text-opacity:1;color:rgb(249 115 22/var(--tw-text-opacity,1))}.text-pink-400{--tw-text-opacity:1;color:rgb(244 114 182/var(--tw-text-opacity,1))}.text-purple-400{--tw-text-opacity:1;color:rgb(192 132 252/var(--tw-text-opacity,1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211/var(--tw-text-opacity,1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.text-sky-400{--tw-text-opacity:1;color:rgb(56 189 248/var(--tw-text-opacity,1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-white\/90{color:hsla(0,0%,100%,.9)}.underline{text-decoration-line:underline}.overline{text-decoration-line:overline}.line-through{text-decoration-line:line-through}.opacity-40{opacity:.4}.opacity-70{opacity:.7}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-md,.shadow-xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color)}.shadow-lilac-500\/15{--tw-shadow-color:rgba(139,124,246,.15);--tw-shadow:var(--tw-shadow-colored)}.shadow-lilac-500\/20{--tw-shadow-color:rgba(139,124,246,.2);--tw-shadow:var(--tw-shadow-colored)}.ring-1{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color)}.ring-1,.ring-2{box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color)}.ring-gold-400{--tw-ring-opacity:1;--tw-ring-color:rgb(255 202 40/var(--tw-ring-opacity,1))}.ring-lilac-500{--tw-ring-opacity:1;--tw-ring-color:rgb(139 124 246/var(--tw-ring-opacity,1))}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-200{transition-duration:.2s}.selection\:bg-lilac-500\/30 ::-moz-selection{background-color:rgba(139,124,246,.3)}.selection\:bg-lilac-500\/30 ::selection{background-color:rgba(139,124,246,.3)}.selection\:text-white ::-moz-selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:text-white ::selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:bg-lilac-500\/30::-moz-selection{background-color:rgba(139,124,246,.3)}.selection\:bg-lilac-500\/30::selection{background-color:rgba(139,124,246,.3)}.selection\:text-white::-moz-selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:border-lilac-500:hover{--tw-border-opacity:1;border-color:rgb(139 124 246/var(--tw-border-opacity,1))}.hover\:bg-emerald-400:hover{--tw-bg-opacity:1;background-color:rgb(52 211 153/var(--tw-bg-opacity,1))}.hover\:bg-gold-500:hover{--tw-bg-opacity:1;background-color:rgb(255 193 7/var(--tw-bg-opacity,1))}.hover\:bg-lilac-600:hover{--tw-bg-opacity:1;background-color:rgb(119 102 242/var(--tw-bg-opacity,1))}.hover\:bg-navy-700:hover{--tw-bg-opacity:1;background-color:rgb(46 41 105/var(--tw-bg-opacity,1))}.hover\:bg-navy-750:hover{--tw-bg-opacity:1;background-color:rgb(37 33 87/var(--tw-bg-opacity,1))}.hover\:bg-navy-800:hover{--tw-bg-opacity:1;background-color:rgb(29 26 69/var(--tw-bg-opacity,1))}.hover\:bg-navy-850:hover{--tw-bg-opacity:1;background-color:rgb(22 20 54/var(--tw-bg-opacity,1))}.hover\:bg-rose-600:hover{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.hover\:text-rose-400:hover{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.focus\:border-lilac-500:focus{--tw-border-opacity:1;border-color:rgb(139 124 246/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.disabled\:cursor-not-allowed:disabled{cursor:not-allowed}.disabled\:opacity-40:disabled{opacity:.4}.group[open] .group-open\:rotate-180{--tw-rotate:180deg;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width:640px){.sm\:inline{display:inline}.sm\:w-auto{width:auto}.sm\:max-w-md{max-width:28rem}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:space-x-3>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.75rem*var(--tw-space-x-reverse));margin-left:calc(.75rem*(1 - var(--tw-space-x-reverse)))}.sm\:rounded-2xl{border-radius:1rem}.sm\:p-4{padding:1rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:sticky{position:sticky}.lg\:hidden{display:none}.lg\:translate-x-0{--tw-translate-x:0px;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.lg\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.lg\:divide-x>:not([hidden])~:not([hidden]){--tw-divide-x-reverse:0;border-right-width:calc(1px*var(--tw-divide-x-reverse));border-left-width:calc(1px*(1 - var(--tw-divide-x-reverse)))}.lg\:divide-y-0>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(0px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(0px*var(--tw-divide-y-reverse))}}@media (min-width:1280px){.xl\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}</style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+    <!-- Desmos Graphing Calculator API -->
+    <script src="https://www.desmos.com/api/v1.9/calculator.js?apiKey=dcb31709b452b1cf9dc26972add0fda6"></script>
+
+    <style>
+        body {
+            background-color: #100f29;
+            color: #f8fafc;
+            font-family: 'Inter', sans-serif;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #100f29;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2e2969;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #463f99;
+        }
+        .eliminated-option {
+            opacity: 0.45;
+            text-decoration: line-through;
+        }
+        .topic-practice-card { display:flex; align-items:center; gap:.85rem; text-align:left; padding:1rem; border:1px solid #2e2969; background:#100f29; border-radius:1rem; color:#f8fafc; transition:.18s; min-width:0; }
+        .topic-practice-card:hover { border-color:#8b7cf6; background:#1d1a45; transform:translateY(-1px); }
+        .topic-practice-card .topic-icon { display:flex; align-items:center; justify-content:center; width:2.65rem; height:2.65rem; flex-shrink:0; border-radius:.8rem; background:rgba(139,124,246,.16); color:#b8adff; font-weight:800; font-size:1.05rem; }
+        .topic-practice-card b { display:block; font-size:.78rem; line-height:1.3; }
+        .topic-practice-card small { display:block; color:#94a3b8; font-size:.67rem; line-height:1.4; margin-top:.25rem; }
+        .progress-track { height:.55rem; border-radius:999px; background:#252157; overflow:hidden; }
+        .progress-fill { height:100%; border-radius:999px; background:linear-gradient(90deg,#8b7cf6,#34d399); }
+
+
+
+        /* --- Telegram Mini App fixes --- */
+        [data-nav="ranking"] { display: none !important; }
+        html, body { overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
+        .h-screen { height: 100vh; height: 100dvh; }
+        .min-h-screen { min-height: 100vh; min-height: 100dvh; }
+        body { padding-bottom: env(safe-area-inset-bottom, 0px); }
+        @media (max-width: 640px) {
+            #desmos-window { left: 2.5vw !important; right: 2.5vw !important; top: 4.5rem !important; width: 95vw !important; height: 70vh !important; height: 70dvh !important; }
+            #desmos-size-btn { display: none; }
+        }
+
+        /* --- Sidebar menu polish --- */
+        .side-link { text-align: left; justify-content: flex-start; }
+        .side-link .side-ico {
+            width: 2rem; height: 2rem; flex-shrink: 0;
+            display: inline-flex; align-items: center; justify-content: center;
+            border-radius: 0.6rem; background: rgba(255,255,255,0.05);
+            transition: background .15s;
+        }
+        .side-link .side-ico i { width: auto; }
+        .side-link:hover .side-ico { background: rgba(255,255,255,0.10); }
+        .side-link.is-active .side-ico { background: rgba(255,255,255,0.20); }
+        .side-link.is-active .side-ico i { color: #fff !important; }
+        .side-link.side-between { justify-content: space-between; }
+    </style>
+</head>
+<body class="min-h-screen flex bg-navy-900 text-slate-100 selection:bg-lilac-500/30 selection:text-white">
+
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="mobile-backdrop" onclick="toggleMobileSidebar()" class="hidden fixed inset-0 bg-black/60 z-30 lg:hidden"></div>
+
+    <!-- LEFT SIDEBAR -->
+    <aside id="sidebar" class="fixed lg:sticky top-0 left-0 z-40 h-screen w-64 bg-navy-950 border-r border-navy-800 flex flex-col justify-between transition-transform duration-200 -translate-x-full lg:translate-x-0 shrink-0 overflow-y-auto">
+        <div class="p-5">
+            <!-- Brand -->
+            <div class="flex items-center justify-between mb-7 px-1">
+                <button onclick="navigateTo('home')" class="flex items-center space-x-0.5 text-left group">
+                    <span class="text-2xl font-extrabold tracking-tight text-white">SAT</span>
+                    <span class="text-2xl font-extrabold tracking-tight text-gold-400">Mathly</span>
+                </button>
+                <button onclick="toggleMobileSidebar()" class="lg:hidden text-slate-400 hover:text-white">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Main Nav -->
+            <nav class="space-y-1">
+                <button onclick="navigateTo('home')" data-nav="home" class="side-link is-active w-full flex items-center space-x-3 px-3.5 py-2 rounded-xl text-sm font-semibold transition-all bg-lilac-500 text-white shadow-md shadow-lilac-500/20">
+                    <span class="side-ico"><i class="fa-solid fa-house text-xs"></i></span>
+                    <span>Bosh sahifa</span>
+                </button>
+                <button onclick="navigateTo('live')" data-nav="live" class="side-link w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition-all text-slate-300 hover:bg-navy-850 hover:text-white">
+                    <span class="side-ico"><i class="fa-solid fa-podcast text-xs text-slate-400"></i></span>
+                    <span>Jonli dars</span>
+                </button>
+            </nav>
+
+            <!-- O'QITUVCHIDAN -->
+            <div class="mt-6">
+                <div class="px-3.5 mb-2 text-[10px] font-bold uppercase tracking-widest text-slate-500">O'qituvchidan</div>
+                <nav class="space-y-1">
+                    <button onclick="navigateTo('books')" data-nav="books" class="side-link w-full flex items-center space-x-3 px-3.5 py-2 rounded-xl text-sm font-medium transition-all text-slate-300 hover:bg-navy-850 hover:text-white">
+                        <span class="side-ico"><i class="fa-solid fa-book-open text-xs text-sky-400"></i></span>
+                        <span>Kitoblar</span>
+                    </button>
+                    <button onclick="navigateTo('homework')" data-nav="homework" class="side-link w-full flex items-center space-x-3 px-3.5 py-2 rounded-xl text-sm font-medium transition-all text-slate-300 hover:bg-navy-850 hover:text-white">
+                        <span class="side-ico"><i class="fa-solid fa-file-lines text-xs text-amber-300"></i></span>
+                        <span>Testlar va uyga vazifa</span>
+                    </button>
+                </nav>
+            </div>
+
+            <!-- MUSTAQIL MASHQ -->
+            <div class="mt-6">
+                <div class="px-3.5 mb-2 text-[10px] font-bold uppercase tracking-widest text-slate-500">Mustaqil mashq</div>
+                <nav class="space-y-1">
+                    <button onclick="navigateTo('bank')" data-nav="bank" class="side-link side-between w-full flex items-center justify-between px-3.5 py-2 rounded-xl text-sm font-medium transition-all text-slate-300 hover:bg-navy-850 hover:text-white">
+                        <span class="flex items-center space-x-3">
+                            <span class="side-ico"><i class="fa-solid fa-layer-group text-xs text-emerald-400"></i></span>
+                            <span>Savollar banki</span>
+                        </span>
+                        <span id="sidebar-q-count" class="text-[11px] font-bold bg-navy-800 text-slate-300 px-2 py-0.5 rounded-md">76</span>
+                    </button>
+                    <button onclick="navigateTo('mock')" data-nav="mock" class="side-link w-full flex items-center space-x-3 px-3.5 py-2 rounded-xl text-sm font-medium transition-all text-slate-300 hover:bg-navy-850 hover:text-white">
+                        <span class="side-ico"><i class="fa-solid fa-stopwatch text-xs text-purple-400"></i></span>
+                        <span>Mock testlar</span>
+                    </button>
+                    <button onclick="navigateTo('materials')" data-nav="materials" class="side-link w-full flex items-center space-x-3 px-3.5 py-2 rounded-xl text-sm font-medium transition-all text-slate-300 hover:bg-navy-850 hover:text-white">
+                        <span class="side-ico"><i class="fa-solid fa-folder-open text-xs text-indigo-300"></i></span>
+                        <span>Imtihon materiallari</span>
+                    </button>
+                    <button onclick="navigateTo('mistakes')" data-nav="mistakes" class="side-link w-full flex items-center space-x-3 px-3.5 py-2 rounded-xl text-sm font-medium transition-all text-slate-300 hover:bg-navy-850 hover:text-white">
+                        <span class="side-ico"><i class="fa-solid fa-rotate-left text-xs text-rose-400"></i></span>
+                        <span>Xatolar</span>
+                    </button>
+                    <button onclick="navigateTo('saved')" data-nav="saved" class="side-link w-full flex items-center space-x-3 px-3.5 py-2 rounded-xl text-sm font-medium transition-all text-slate-300 hover:bg-navy-850 hover:text-white">
+                        <span class="side-ico"><i class="fa-solid fa-tag text-xs text-pink-400"></i></span>
+                        <span>Saqlanganlar</span>
+                    </button>
+                </nav>
+            </div>
+
+            <!-- TARAQQIYOT -->
+            <div class="mt-6">
+                <div class="px-3.5 mb-2 text-[10px] font-bold uppercase tracking-widest text-slate-500">Taraqqiyot</div>
+                <nav class="space-y-1">
+                    <button onclick="navigateTo('results')" data-nav="results" class="side-link w-full flex items-center space-x-3 px-3.5 py-2 rounded-xl text-sm font-medium transition-all text-slate-300 hover:bg-navy-850 hover:text-white">
+                        <span class="side-ico"><i class="fa-solid fa-chart-line text-xs text-cyan-400"></i></span>
+                        <span>Natijalar</span>
+                    </button>
+                    <button onclick="navigateTo('ranking')" data-nav="ranking" class="hidden side-link w-full flex items-center space-x-3 px-3.5 py-2 rounded-xl text-sm font-medium transition-all text-slate-300 hover:bg-navy-850 hover:text-white">
+                        <span class="side-ico"><i class="fa-solid fa-trophy text-xs text-gold-400"></i></span>
+                        <span>Reyting</span>
+                    </button>
+                    <button onclick="navigateTo('profile')" data-nav="profile" class="side-link w-full flex items-center space-x-3 px-3.5 py-2 rounded-xl text-sm font-medium transition-all text-slate-300 hover:bg-navy-850 hover:text-white">
+                        <span class="side-ico"><i class="fa-regular fa-user text-xs text-slate-400"></i></span>
+                        <span>Profil</span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </aside>
+
+    <!-- RIGHT WORKSPACE -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+        <!-- TOP HEADER BAR -->
+        <header class="sticky top-0 z-20 h-16 bg-navy-900/95 backdrop-blur border-b border-navy-800 px-4 sm:px-8 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <button onclick="toggleMobileSidebar()" class="lg:hidden w-9 h-9 rounded-lg bg-navy-850 border border-navy-700 flex items-center justify-center text-slate-200">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <h2 id="top-page-title" class="text-base sm:text-lg font-bold text-white">Bosh sahifa</h2>
+            </div>
+
+            <div class="flex items-center space-x-2.5 sm:space-x-3">
+                <!-- Streak Pill -->
+                <div class="flex items-center space-x-1.5 bg-navy-850 border border-navy-700/80 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold text-orange-400">
+                    <i class="fa-solid fa-fire text-orange-500"></i>
+                    <span id="streak-count">0 kun</span>
+                </div>
+
+                <!-- Desmos Calculator Button -->
+                <button onclick="toggleDesmos()" id="top-calc-btn" class="flex items-center space-x-2 bg-navy-850 hover:bg-navy-750 border border-navy-700/80 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold text-white transition">
+                    <i class="fa-solid fa-table-cells text-rose-400"></i>
+                    <span>Kalkulyator</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- TOAST -->
+        <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col space-y-2 pointer-events-none"></div>
+
+        <!-- MAIN DYNAMIC CONTENT -->
+        <main class="flex-1 p-4 sm:p-8 max-w-6xl w-full mx-auto">
+
+            <!-- =========================================================
+                 1. BOSH SAHIFA (DASHBOARD)
+                 ========================================================= -->
+            <section id="page-home" class="page-view space-y-6">
+                <div>
+                    <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                        Xayrli tong, <span id="dashboard-user-name">Do'stim</span>!
+                    </h1>
+                    <p class="text-sm text-slate-400 mt-1">
+                        Bugun <span id="dashboard-target-score">780</span> ballga yana bir qadam yaqinlang.
+                    </p>
+                </div>
+
+                <!-- Daily Goal Banner -->
+                <div class="bg-lilac-500 rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-lg shadow-lilac-500/15">
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-extrabold text-white">Bugungi maqsad: <span id="daily-goal-count">10</span> ta savol</h2>
+                        <p class="text-sm text-white/90 mt-1">
+                            Hozir <span id="home-session-q-count">10</span> ta real SAT savolidan iborat mashqni boshlang.
+                        </p>
+                    </div>
+                    <button onclick="startPracticeSession({ count: 10, domain: 'All', label: 'Bugungi 10 ta savol' })" class="bg-gold-400 hover:bg-gold-500 text-navy-950 font-extrabold text-sm px-6 py-3.5 rounded-xl shadow-md transition shrink-0 cursor-pointer">
+                        Mashqni boshlash
+                    </button>
+                </div>
+
+                <!-- 3 KPI Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6">
+                        <div id="kpi-solved-count" class="text-3xl font-extrabold text-white">0</div>
+                        <div class="text-xs font-medium text-slate-400 mt-1.5">Yechilgan savollar</div>
+                    </div>
+                    <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6">
+                        <div id="kpi-accuracy" class="text-3xl font-extrabold text-emerald-400">0%</div>
+                        <div class="text-xs font-medium text-slate-400 mt-1.5">Aniqlik</div>
+                    </div>
+                    <div class="hidden bg-navy-850 border border-navy-800 rounded-2xl p-6">
+                        <div id="kpi-rank" class="text-3xl font-extrabold text-gold-400">—</div>
+                        <div class="text-xs font-medium text-slate-400 mt-1.5">Guruhdagi o'rin</div>
+                    </div>
+                </div>
+
+                <!-- Zaif mavzular -->
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6">
+                    <h3 class="text-lg font-bold text-white mb-4">Zaif mavzular</h3>
+                    <div class="divide-y divide-navy-800">
+                        <div class="py-4 flex items-center justify-between gap-4">
+                            <div>
+                                <div class="text-sm sm:text-base font-bold text-white">Geometriya va trigonometriya</div>
+                                <div id="weak-geo-mistakes" class="text-xs text-slate-400 mt-0.5">0 ta xato</div>
+                            </div>
+                            <div class="flex items-center space-x-3 shrink-0">
+                                <span id="weak-geo-pct" class="text-xs font-bold bg-rose-500/20 text-rose-400 px-2.5 py-1 rounded-lg">0%</span>
+                                <button onclick="startPracticeSession({ domain: 'Geometry & Trigonometry', count: 8, label: 'Geometriya va trigonometriya' })" class="bg-navy-750 hover:bg-navy-700 text-white text-xs font-bold px-4 py-2 rounded-xl transition cursor-pointer">
+                                    Mashq
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="py-4 flex items-center justify-between gap-4">
+                            <div>
+                                <div class="text-sm sm:text-base font-bold text-white">Chiziqli bo'lmagan tenglamalar</div>
+                                <div id="weak-adv-mistakes" class="text-xs text-slate-400 mt-0.5">0 ta xato</div>
+                            </div>
+                            <div class="flex items-center space-x-3 shrink-0">
+                                <span id="weak-adv-pct" class="text-xs font-bold bg-rose-500/20 text-rose-400 px-2.5 py-1 rounded-lg">0%</span>
+                                <button onclick="startPracticeSession({ domain: 'Advanced Math', count: 8, label: "Chiziqli bo'lmagan tenglamalar" })" class="bg-navy-750 hover:bg-navy-700 text-white text-xs font-bold px-4 py-2 rounded-xl transition cursor-pointer">
+                                    Mashq
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =========================================================
+                 2. TEST / MASHQ JARAYONI (BLUEBOOK + DESMOS)
+                 ========================================================= -->
+            <section id="page-test" class="page-view hidden space-y-4">
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl overflow-hidden">
+                    <!-- Test Top Bar -->
+                    <div class="bg-navy-950 border-b border-navy-800 px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex items-center space-x-3">
+                            <span id="test-session-label" class="bg-lilac-500 text-white text-xs font-bold px-3 py-1 rounded-lg">SAT Math</span>
+                            <span id="test-q-domain" class="text-xs text-slate-400 font-medium">Algebra</span>
+                        </div>
+
+                        <div class="flex items-center space-x-2.5 bg-navy-850 border border-navy-700 px-3.5 py-1.5 rounded-xl">
+                            <i class="fa-regular fa-clock text-gold-400 text-xs"></i>
+                            <span id="test-timer" class="font-mono font-bold text-sm text-white">15:00</span>
+                            <button onclick="toggleTimerVisibility()" id="timer-hide-btn" class="text-[11px] text-slate-400 hover:text-white underline ml-1">Yashirish</button>
+                        </div>
+
+                        <div class="flex items-center space-x-2">
+                            <button onclick="toggleDesmos()" class="bg-navy-800 hover:bg-navy-700 border border-navy-700 text-white px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center space-x-1.5 transition">
+                                <i class="fa-solid fa-table-cells text-rose-400"></i>
+                                <span>Desmos</span>
+                            </button>
+                            <button onclick="toggleModal('reference-modal')" class="bg-navy-800 hover:bg-navy-700 border border-navy-700 text-white px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center space-x-1.5 transition">
+                                <i class="fa-solid fa-square-root-variable text-emerald-400"></i>
+                                <span class="hidden sm:inline">Formulalar</span>
+                            </button>
+                            <button onclick="confirmFinishTest()" class="bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-extrabold px-4 py-1.5 rounded-xl text-xs transition cursor-pointer">
+                                Yakunlash
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Split Screen -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-navy-800 min-h-[430px]">
+                        <!-- Left Passage -->
+                        <div class="p-6 sm:p-7 bg-navy-900/40 overflow-y-auto max-h-[540px]">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Shart / Kontekst</span>
+                                <span id="test-q-difficulty" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300">Medium</span>
+                            </div>
+                            <div id="test-q-passage" class="text-sm sm:text-base text-slate-200 leading-relaxed whitespace-pre-line"></div>
+                        </div>
+
+                        <!-- Right Question & Options -->
+                        <div class="p-6 sm:p-7 flex flex-col justify-between overflow-y-auto max-h-[540px]">
+                            <div>
+                                <div class="flex items-center justify-between pb-4 mb-5 border-b border-navy-800">
+                                    <div class="flex items-center space-x-2.5">
+                                        <span id="test-q-num" class="w-8 h-8 rounded-lg bg-lilac-500 text-white font-bold text-sm flex items-center justify-center">1</span>
+                                        <button onclick="toggleFlagQuestion()" id="test-flag-btn" class="flex items-center space-x-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg border border-navy-700 text-slate-300 hover:bg-navy-800 transition">
+                                            <i class="fa-regular fa-flag"></i>
+                                            <span>Belgilar</span>
+                                        </button>
+                                        <button onclick="toggleSaveCurrentQuestion()" id="test-save-btn" class="flex items-center space-x-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg border border-navy-700 text-slate-300 hover:bg-navy-800 transition">
+                                            <i class="fa-regular fa-bookmark"></i>
+                                            <span>Saqlash</span>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div id="test-q-text" class="text-base sm:text-lg font-semibold text-white leading-relaxed mb-5 whitespace-pre-line"></div>
+                                <div id="test-options" class="space-y-3"></div>
+                            </div>
+
+                            <div id="test-explanation-box" class="hidden mt-6 p-4 rounded-xl bg-navy-950 border border-lilac-500/40">
+                                <div class="text-xs font-bold text-gold-400 mb-1"><i class="fa-solid fa-lightbulb mr-1"></i>Yechim tahlili:</div>
+                                <div id="test-explanation-text" class="text-xs sm:text-sm text-slate-300 leading-relaxed whitespace-pre-line"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Nav -->
+                    <div class="bg-navy-950 border-t border-navy-800 px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
+                        <button onclick="exitTestToHome()" class="text-xs font-semibold text-slate-400 hover:text-rose-400 transition">
+                            <i class="fa-solid fa-arrow-left mr-1"></i> Chiqish
+                        </button>
+                        <div class="flex flex-col items-center gap-1.5">
+                            <div id="test-nav-pills" class="flex flex-wrap items-center justify-center gap-1.5"></div>
+                            <div class="flex flex-wrap justify-center gap-3 text-[10px] text-slate-500"><span><i class="fa-solid fa-circle text-lilac-400 mr-1"></i>Javob berilgan</span><span><i class="fa-solid fa-circle text-amber-400 mr-1"></i>Belgilangan</span><span><i class="fa-regular fa-circle mr-1"></i>Javobsiz</span></div>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <button onclick="prevQuestion()" id="prev-q-btn" class="px-4 py-2 rounded-xl border border-navy-700 bg-navy-850 text-xs font-bold text-slate-200 hover:bg-navy-800 disabled:opacity-40 transition">
+                                Oldingi
+                            </button>
+                            <button onclick="nextQuestion()" id="next-q-btn" class="px-5 py-2 rounded-xl bg-lilac-500 hover:bg-lilac-600 text-xs font-bold text-white transition cursor-pointer">
+                                Keyingi
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =========================================================
+                 3. SAVOLLAR BANKI (76 TA SAVOL)
+                 ========================================================= -->
+            <section id="page-bank" class="page-view hidden space-y-5">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <h1 class="text-2xl font-extrabold text-white">Savollar banki</h1>
+                        <p class="text-sm text-slate-400">Jami <span id="bank-total-label" class="text-gold-400 font-bold">76</span> ta SAT Math savoli · mavzular bo‘yicha mashq</p>
+                    </div>
+                    <button onclick="startPracticeSession({ count: 15, domain: 'All', label: 'Tanlangan bank mashqi' })" class="bg-gold-400 hover:bg-gold-500 text-navy-950 font-extrabold text-xs px-5 py-2.5 rounded-xl transition cursor-pointer">
+                        15 talik test boshlash
+                    </button>
+                </div>
+
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl p-4 grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <input type="text" id="bank-search" oninput="renderBankPage()" placeholder="Kalit so'z bo'yicha qidirish..." class="bg-navy-900 border border-navy-700 rounded-xl px-3.5 py-2 text-sm text-white focus:border-lilac-500 focus:outline-none">
+                    <select id="bank-domain-filter" onchange="renderBankPage()" class="bg-navy-900 border border-navy-700 rounded-xl px-3.5 py-2 text-sm text-white focus:border-lilac-500 focus:outline-none">
+                        <option value="All">Barcha bo'limlar</option>
+                        <option value="Algebra">Algebra</option>
+                        <option value="Advanced Math">Advanced Math</option>
+                        <option value="Problem-Solving & Data">Problem-Solving & Data</option>
+                        <option value="Geometry & Trigonometry">Geometry & Trigonometry</option>
+                    </select>
+                    <select id="bank-diff-filter" onchange="renderBankPage()" class="bg-navy-900 border border-navy-700 rounded-xl px-3.5 py-2 text-sm text-white focus:border-lilac-500 focus:outline-none">
+                        <option value="All">Barcha qiyinliklar</option>
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                    </select>
+                </div>
+
+                <div id="bank-cards-list" class="space-y-4"></div>
+            </section>
+
+            <!-- =========================================================
+                 4. MOCK TESTLAR
+                 ========================================================= -->
+            <section id="page-mock" class="page-view hidden space-y-5">
+                <div>
+                    <h1 class="text-2xl font-extrabold text-white">Mock testlar</h1>
+                    <p class="text-sm text-slate-400">Digital SAT vaqt rejimi va Desmos kalkulyatori bilan sinov testlari</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold bg-emerald-500/20 text-emerald-400 px-2.5 py-1 rounded-lg">Tezkor modul</span>
+                            <h3 class="text-lg font-bold text-white mt-3">Mini SAT Math (10 savol)</h3>
+                            <p class="text-xs text-slate-400 mt-1">Barcha 4 yo'nalishdan aralash savollar.</p>
+                        </div>
+                        <button onclick="startPracticeSession({ count: 10, domain: 'All', label: 'Mini SAT Math Mock' })" class="mt-5 w-full bg-lilac-500 hover:bg-lilac-600 text-white font-bold text-xs py-2.5 rounded-xl transition cursor-pointer">Boshlash</button>
+                    </div>
+                    <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold bg-amber-500/20 text-amber-300 px-2.5 py-1 rounded-lg">O'rta modul</span>
+                            <h3 class="text-lg font-bold text-white mt-3">Standard Math Module (22 savol)</h3>
+                            <p class="text-xs text-slate-400 mt-1">Haqiqiy SAT modulidagi kabi 22 ta savol.</p>
+                        </div>
+                        <button onclick="startPracticeSession({ count: 22, domain: 'All', label: 'Standard Math Mock (22)' })" class="mt-5 w-full bg-lilac-500 hover:bg-lilac-600 text-white font-bold text-xs py-2.5 rounded-xl transition cursor-pointer">Boshlash</button>
+                    </div>
+                    <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold bg-rose-500/20 text-rose-400 px-2.5 py-1 rounded-lg">780+ Ball</span>
+                            <h3 class="text-lg font-bold text-white mt-3">Hard Challenge (12 savol)</h3>
+                            <p class="text-xs text-slate-400 mt-1">Yuqori ball uchun murakkab savollar to'plami.</p>
+                        </div>
+                        <button onclick="startPracticeSession({ count: 12, domain: 'All', difficulty: 'Hard', label: 'Hard Challenge Mock' })" class="mt-5 w-full bg-gold-400 hover:bg-gold-500 text-navy-950 font-extrabold text-xs py-2.5 rounded-xl transition cursor-pointer">Boshlash</button>
+                    </div>
+                </div>
+
+                <div class="pt-2">
+                    <h2 class="text-lg font-extrabold text-white">Mock testlar</h2>
+                    <p class="text-sm text-slate-400">To‘liqroq sinovlar. Har bir mock alohida natija va urinishlar tarixi bilan saqlanadi.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold bg-lilac-500/20 text-lilac-500 px-2.5 py-1 rounded-lg">Modul 1</span>
+                            <h3 class="text-lg font-bold text-white mt-3">Practice Mock 1</h3>
+                            <p class="text-xs text-slate-400 mt-1">22 savol · 35 daqiqa · Easy 12 / Medium 7 / Hard 3</p>
+                        </div>
+                        <button onclick="startFixedMock(0)" class="mt-5 w-full bg-lilac-500 hover:bg-lilac-600 text-white font-bold text-xs py-2.5 rounded-xl transition cursor-pointer">Boshlash</button>
+                    </div>
+                    <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold bg-lilac-500/20 text-lilac-500 px-2.5 py-1 rounded-lg">Modul 2</span>
+                            <h3 class="text-lg font-bold text-white mt-3">Practice Mock 2</h3>
+                            <p class="text-xs text-slate-400 mt-1">22 savol · 35 daqiqa · Easy 11 / Medium 8 / Hard 3</p>
+                        </div>
+                        <button onclick="startFixedMock(1)" class="mt-5 w-full bg-lilac-500 hover:bg-lilac-600 text-white font-bold text-xs py-2.5 rounded-xl transition cursor-pointer">Boshlash</button>
+                    </div>
+                    <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold bg-lilac-500/20 text-lilac-500 px-2.5 py-1 rounded-lg">Modul 3</span>
+                            <h3 class="text-lg font-bold text-white mt-3">Practice Mock 3</h3>
+                            <p class="text-xs text-slate-400 mt-1">22 savol · 35 daqiqa · Easy 11 / Medium 7 / Hard 4</p>
+                        </div>
+                        <button onclick="startFixedMock(2)" class="mt-5 w-full bg-lilac-500 hover:bg-lilac-600 text-white font-bold text-xs py-2.5 rounded-xl transition cursor-pointer">Boshlash</button>
+                    </div>
+                </div>
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl p-5 sm:p-6 space-y-4">
+                    <div>
+                        <h3 class="text-lg font-extrabold text-white">Mavzu bo'yicha mashq</h3>
+                        <p class="text-xs text-slate-400 mt-1">Kerakli SAT Math yo'nalishini tanlang va shu mavzudan savollar ishlang.</p>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3">
+                        <button onclick="startPracticeSession({domain:'Algebra',count:10,label:'Algebra Practice'})" class="topic-practice-card"><span class="topic-icon">ƒx</span><span><b>Algebra</b><small>Chiziqli tenglamalar va funksiyalar</small></span></button>
+                        <button onclick="startPracticeSession({domain:'Advanced Math',count:10,label:'Advanced Math Practice'})" class="topic-practice-card"><span class="topic-icon">x²</span><span><b>Advanced Math</b><small>Polinomlar va nochiziqli tenglamalar</small></span></button>
+                        <button onclick="startPracticeSession({domain:'Problem-Solving & Data',count:10,label:'Problem-Solving Practice'})" class="topic-practice-card"><span class="topic-icon">%</span><span><b>Problem-Solving & Data</b><small>Foiz, nisbat va ma'lumotlar</small></span></button>
+                        <button onclick="startPracticeSession({domain:'Geometry & Trigonometry',count:10,label:'Geometry Practice'})" class="topic-practice-card"><span class="topic-icon">△</span><span><b>Geometry & Trigonometry</b><small>Geometriya va trigonometriya</small></span></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =========================================================
+                 5. XATOLAR VA SAQLANGANLAR
+                 ========================================================= -->
+            <section id="page-mistakes" class="page-view hidden space-y-5">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h1 class="text-2xl font-extrabold text-white">Xatolar ustida ishlash</h1>
+                        <p class="text-sm text-slate-400">Noto'g'ri yechilgan savollarni qayta mashq qiling</p>
+                    </div>
+                    <button onclick="practiceMistakes()" class="bg-rose-500 hover:bg-rose-600 text-white font-bold text-xs px-4 py-2.5 rounded-xl transition cursor-pointer">Xatolarni mashq qilish</button>
+                </div>
+                <div id="mistakes-list" class="space-y-3"></div>
+            </section>
+
+            <section id="page-saved" class="page-view hidden space-y-5">
+                <div>
+                    <h1 class="text-2xl font-extrabold text-white">Saqlangan savollar</h1>
+                    <p class="text-sm text-slate-400">Keyinchalik ko'rib chiqish uchun belgilangan savollar</p>
+                </div>
+                <div id="saved-list" class="space-y-3"></div>
+            </section>
+
+            <!-- =========================================================
+                 6. NATIJALAR, REYTING, PROFIL VA QO'SHIMCHA BO'LIMLAR
+                 ========================================================= -->
+            <section id="page-results" class="page-view hidden space-y-5">
+                <div class="flex flex-wrap items-end justify-between gap-3">
+                    <div><h1 class="text-2xl font-extrabold text-white">Natijalar va rivojlanish</h1><p class="text-sm text-slate-400 mt-1">SAT Math bo'yicha testlaringiz, kuchli va rivojlantirish kerak bo'lgan mavzular.</p></div>
+                    <button onclick="navigateTo('mock')" class="bg-lilac-500 hover:bg-lilac-600 text-white text-xs font-bold px-4 py-2.5 rounded-xl">Yangi test boshlash</button>
+                </div>
+                <div id="latest-result-panel"></div>
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl p-5 sm:p-6">
+                    <div class="flex items-center justify-between gap-3 mb-4"><h2 class="font-bold text-white">Mavzular bo'yicha umumiy natija</h2><span class="text-[11px] text-slate-500">Barcha yakunlangan testlar</span></div>
+                    <div id="results-topic-analysis" class="space-y-4"></div>
+                </div>
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl p-5 sm:p-6">
+                    <h2 class="font-bold text-white mb-4">Ball rivojlanishi</h2><div id="results-progress-chart" class="space-y-3"></div>
+                </div>
+                <div><h2 class="text-lg font-bold text-white mb-3">Testlar tarixi</h2><div id="results-history-list" class="space-y-3"></div></div>
+            </section>
+
+            <section id="page-ranking" class="page-view hidden space-y-5">
+                <h1 class="text-2xl font-extrabold text-white">Guruh reytingi</h1>
+                <div id="ranking-table" class="bg-navy-850 border border-navy-800 rounded-2xl divide-y divide-navy-800"></div>
+            </section>
+
+            <section id="page-profile" class="page-view hidden space-y-5">
+                <h1 class="text-2xl font-extrabold text-white">Profil sozlamalari</h1>
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 max-w-lg space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 mb-1">Ism</label>
+                        <input id="prof-name" type="text" class="w-full bg-navy-900 border border-navy-700 rounded-xl px-4 py-2.5 text-sm text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 mb-1">Maqsad ball (200–800)</label>
+                        <input id="prof-target" type="number" min="200" max="800" step="10" class="w-full bg-navy-900 border border-navy-700 rounded-xl px-4 py-2.5 text-sm text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 mb-1">Kunlik maqsad (savollar soni)</label>
+                        <input id="prof-goal" type="number" min="1" max="50" class="w-full bg-navy-900 border border-navy-700 rounded-xl px-4 py-2.5 text-sm text-white">
+                    </div>
+                    <button onclick="saveProfileSettings()" class="bg-lilac-500 hover:bg-lilac-600 text-white font-bold text-xs px-5 py-2.5 rounded-xl transition cursor-pointer">Saqlash</button>
+                </div>
+            </section>
+
+            <section id="page-live" class="page-view hidden space-y-4">
+                <h1 class="text-2xl font-extrabold text-white">Jonli dars</h1>
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6">
+                    <p class="text-sm text-slate-300">Hozirda rejalashtirilgan jonli darslar jadvali bo'sh. Mustaqil mashq yoki mock testlarni boshlashingiz mumkin.</p>
+                </div>
+            </section>
+
+            <section id="page-books" class="page-view hidden space-y-4">
+                <h1 class="text-2xl font-extrabold text-white">Kitoblar</h1>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-navy-850 border border-navy-800 rounded-2xl p-5">
+                        <h3 class="font-bold text-white">Digital SAT Math Complete Guide</h3>
+                        <p class="text-xs text-slate-400 mt-1">Algebra, Advanced Math, Problem-Solving va Geometry bo'yicha qo'llanma.</p>
+                    </div>
+                    <div class="bg-navy-850 border border-navy-800 rounded-2xl p-5">
+                        <h3 class="font-bold text-white">Desmos Mastery for 800 Scorers</h3>
+                        <p class="text-xs text-slate-400 mt-1">Grafliklar, regressiya va tenglamalarni Desmosda tez yechish usullari.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="page-homework" class="page-view hidden space-y-4">
+                <h1 class="text-2xl font-extrabold text-white">Testlar va uyga vazifa</h1>
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 flex items-center justify-between">
+                    <div>
+                        <h3 class="font-bold text-white">Haftalik Algebra va Advanced Math vazifasi</h3>
+                        <p class="text-xs text-slate-400 mt-1">10 ta saralangan savol</p>
+                    </div>
+                    <button onclick="startPracticeSession({ count: 10, domain: 'Algebra', label: 'Uyga vazifa: Algebra' })" class="bg-gold-400 hover:bg-gold-500 text-navy-950 font-extrabold text-xs px-4 py-2.5 rounded-xl cursor-pointer">Boshlash</button>
+                </div>
+            </section>
+
+            <section id="page-materials" class="page-view hidden space-y-4">
+                <h1 class="text-2xl font-extrabold text-white">Imtihon materiallari</h1>
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 flex items-center justify-between">
+                    <div>
+                        <h3 class="font-bold text-white">SAT Math Formula Reference Sheet</h3>
+                        <p class="text-xs text-slate-400 mt-1">Geometriya, maxsus to'g'ri burchakli uchburchaklar va hajm formulalari</p>
+                    </div>
+                    <button onclick="toggleModal('reference-modal')" class="bg-lilac-500 hover:bg-lilac-600 text-white font-bold text-xs px-4 py-2.5 rounded-xl cursor-pointer">O'qish</button>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- =========================================================
+         DESMOS GRAPHING CALCULATOR (DRAGGABLE & RESIZABLE)
+         ========================================================= -->
+    <div id="desmos-window" class="hidden fixed top-20 right-6 z-50 bg-white rounded-2xl border border-slate-300 shadow-2xl overflow-hidden flex flex-col text-slate-900" style="width: 580px; height: 460px; max-width: 95vw; max-height: 82vh;">
+        <div id="desmos-header" class="bg-slate-900 text-white px-4 py-2.5 flex justify-between items-center cursor-move select-none shrink-0">
+            <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-grip-vertical text-slate-500 text-xs"></i>
+                <i class="fa-solid fa-calculator text-emerald-400 text-xs"></i>
+                <span class="text-xs font-bold uppercase tracking-wider">Desmos Graphing Calculator</span>
+            </div>
+            <div class="flex items-center space-x-2">
+                <button onclick="resetDesmosCalculator()" class="text-[11px] text-slate-300 hover:text-white bg-slate-800 hover:bg-slate-700 px-2 py-1 rounded transition">Clear All</button>
+                <button onclick="toggleDesmosSize()" id="desmos-size-btn" class="text-slate-300 hover:text-white px-1.5 py-1 transition">
+                    <i class="fa-solid fa-up-right-and-down-left-from-center text-xs"></i>
+                </button>
+                <button onclick="toggleDesmos()" class="text-slate-400 hover:text-rose-400 px-1.5 py-1 transition">
+                    <i class="fa-solid fa-xmark text-sm"></i>
+                </button>
+            </div>
+        </div>
+        <div id="desmos-container" class="w-full flex-grow bg-white"></div>
+    </div>
+
+    <!-- REFERENCE MODAL -->
+    <div id="reference-modal" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4">
+        <div class="bg-navy-850 border border-navy-700 rounded-2xl max-w-xl w-full overflow-hidden">
+            <div class="bg-navy-950 px-5 py-3.5 flex justify-between items-center border-b border-navy-800">
+                <span class="text-sm font-bold text-white"><i class="fa-solid fa-square-root-variable mr-2 text-emerald-400"></i>SAT Math Formulalar</span>
+                <button onclick="toggleModal('reference-modal')" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
+            </div>
+            <div class="p-5 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-200">
+                <div class="p-3.5 rounded-xl bg-navy-900 border border-navy-800">
+                    <div class="font-bold text-white mb-1">Doira</div>
+                    <p class="font-mono">A = πr² | C = 2πr</p>
+                    <p class="text-slate-400 mt-1">360° yoki 2π radian</p>
+                </div>
+                <div class="p-3.5 rounded-xl bg-navy-900 border border-navy-800">
+                    <div class="font-bold text-white mb-1">Uchburchak</div>
+                    <p class="font-mono">A = ½bh | a² + b² = c²</p>
+                    <p class="text-slate-400 mt-1">Ichki burchaklar yig'indisi = 180°</p>
+                </div>
+                <div class="p-3.5 rounded-xl bg-navy-900 border border-navy-800">
+                    <div class="font-bold text-white mb-1">Maxsus to'g'ri burchakli</div>
+                    <p class="font-mono">30°-60°-90°: x, x√3, 2x</p>
+                    <p class="font-mono">45°-45°-90°: x, x, x√2</p>
+                </div>
+                <div class="p-3.5 rounded-xl bg-navy-900 border border-navy-800">
+                    <div class="font-bold text-white mb-1">Hajmlar</div>
+                    <p class="font-mono">Prizma: lwh | Silindr: πr²h</p>
+                    <p class="font-mono">Shar: (4/3)πr³ | Konus: (1/3)πr²h</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONFIRM MODAL -->
+    <div id="confirm-modal" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4">
+        <div class="bg-navy-850 border border-navy-700 rounded-2xl max-w-sm w-full p-6">
+            <h3 id="confirm-title" class="text-base font-extrabold text-white mb-2">Tasdiqlash</h3>
+            <p id="confirm-message" class="text-xs text-slate-300 mb-5"></p>
+            <div class="flex justify-end space-x-2">
+                <button onclick="closeConfirmModal()" class="px-4 py-2 rounded-xl border border-navy-700 text-xs font-bold text-slate-300 hover:bg-navy-800">Bekor qilish</button>
+                <button id="confirm-ok-btn" class="px-4 py-2 rounded-xl bg-lilac-500 hover:bg-lilac-600 text-white text-xs font-bold cursor-pointer">Tasdiqlash</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- TOPIC PRACTICE MODAL -->
+    <div id="topic-modal" class="hidden fixed inset-0 bg-black/70 z-50 flex items-end sm:items-center justify-center sm:p-4" onclick="if(event.target===this)closeTopicModal()">
+        <div class="bg-navy-850 border border-navy-700 rounded-t-2xl sm:rounded-2xl w-full sm:max-w-md p-5 sm:p-6 max-h-[90vh] overflow-y-auto">
+            <div class="flex items-start justify-between gap-3 mb-4">
+                <div class="min-w-0">
+                    <div id="topic-modal-domain" class="text-[11px] font-bold uppercase tracking-wider text-slate-500"></div>
+                    <h3 id="topic-modal-title" class="text-lg font-extrabold text-white leading-snug"></h3>
+                </div>
+                <button onclick="closeTopicModal()" class="w-11 h-11 shrink-0 rounded-xl text-slate-400 hover:text-white hover:bg-navy-800 flex items-center justify-center"><i class="fa-solid fa-xmark text-lg"></i></button>
+            </div>
+            <div class="text-xs font-bold text-slate-300 mb-2">Savollar soni</div>
+            <div id="topic-count-chips" class="flex flex-wrap gap-2 mb-5"></div>
+            <div class="text-xs font-bold text-slate-300 mb-2">Qiyinlik</div>
+            <div id="topic-diff-chips" class="flex flex-wrap gap-2 mb-4"></div>
+            <div id="topic-modal-info" class="text-xs text-slate-400 mb-4"></div>
+            <button id="topic-start-btn" onclick="startTopicFromModal()" class="w-full min-h-[48px] bg-gold-400 hover:bg-gold-500 disabled:opacity-40 disabled:cursor-not-allowed text-navy-950 font-extrabold text-sm rounded-xl transition cursor-pointer">Boshlash</button>
+        </div>
+    </div>
+
+    <script>
+        /* ============================================================================
+           76 TA SAT MATH SAVOLI
+           ============================================================================ */
+        const SAT_QUESTIONS = [
+            {
+                id: 'q1', section: 'Math', domain: 'Algebra', difficulty: 'Medium',
+                passage: 'A linear function $f$ is defined by $f(x) = mx + b$, where $m$ and $b$ are constants. In the $xy$-plane, the graph of $y = f(x)$ passes through the points $(2, 11)$ and $(5, 23)$.',
+                question: 'What is the value of $f(8)$?',
+                options: ['31', '35', '39', '43'], correctIndex: 1,
+                explanation: 'Step 1: Find the slope $m$ using the two points: $m = \\frac{23 - 11}{5 - 2} = \\frac{12}{3} = 4$.\nStep 2: Use point-slope form to find $b$: $11 = 4(2) + b \\Rightarrow 11 = 8 + b \\Rightarrow b = 3$.\nStep 3: Evaluate $f(8)$: $f(8) = 4(8) + 3 = 32 + 3 = 35$.'
+            },
+            {
+                id: 'q2', section: 'Math', domain: 'Advanced Math', difficulty: 'Hard',
+                passage: '$$x^2 - 14x + c = 0$$',
+                question: 'In the given quadratic equation, $c$ is a constant. If the equation has exactly one real solution, what is the value of $c$?',
+                options: ['7', '14', '49', '196'], correctIndex: 2,
+                explanation: 'A quadratic equation $ax^2 + bx + c = 0$ has exactly one real solution when its discriminant ($b^2 - 4ac$) equals $0$.\nHere, $a = 1$ and $b = -14$.\n$(-14)^2 - 4(1)(c) = 0 \\Rightarrow 196 - 4c = 0 \\Rightarrow c = 49$.'
+            },
+            {
+                id: 'q3', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Medium',
+                passage: 'In right triangle $ABC$, angle $B$ is a right angle ($90^\\circ$). The length of side $AB$ is $8$, and the length of hypotenuse $AC$ is $17$.',
+                question: 'What is the value of $\\tan(A)$?',
+                options: ['$\\frac{8}{17}$', '$\\frac{15}{17}$', '$\\frac{8}{15}$', '$\\frac{15}{8}$'], correctIndex: 3,
+                explanation: 'Step 1: Use the Pythagorean theorem to find side $BC$: $8^2 + BC^2 = 17^2 \\Rightarrow 64 + BC^2 = 289 \\Rightarrow BC = 15$.\nStep 2: $\\tan(A) = \\frac{\\text{Opposite}}{\\text{Adjacent}} = \\frac{15}{8}$.'
+            },
+            {
+                id: 'q4', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Easy',
+                passage: 'A renewable energy startup increased its solar panel production by $25\\%$ from 2024 to 2025. In 2025, the company produced $4,500$ panels.',
+                question: 'How many solar panels did the company produce in 2024?',
+                options: ['3,375', '3,600', '3,825', '4,000'], correctIndex: 1,
+                explanation: '$1.25P = 4,500 \\Rightarrow P = \\frac{4,500}{1.25} = 3,600$ solar panels.'
+            },
+            {
+                id: 'q5', section: 'Math', domain: 'Advanced Math', difficulty: 'Hard',
+                passage: '$$g(x) = 3(2)^{x - 1} + 5$$',
+                question: 'The function $g$ is defined by the equation above. What is the $y$-intercept of the graph of $y = g(x)$ in the $xy$-plane?',
+                options: ['$(0, 5)$', '$(0, 6.5)$', '$(0, 8)$', '$(0, 11)$'], correctIndex: 1,
+                explanation: '$g(0) = 3(2)^{-1} + 5 = 1.5 + 5 = 6.5$. So the $y$-intercept is $(0, 6.5)$.'
+            },
+            {
+                id: 'q6', section: 'Math', domain: 'Algebra', difficulty: 'Easy',
+                passage: '',
+                question: 'If $7x+3=31$, what is the value of $x$',
+                options: ['$-4$','$4$','$28$','$-11$'], correctIndex: 1,
+                explanation: 'Subtract 3 from both sides, $7x=28$, divide both sides by 7, and the result is 4.'
+            },
+            {
+                id: 'q7', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: '',
+                question: 'The function $f$ is defined by $f(x) = x^2 - 6x + 5$. What is the minimum value of $f(x)$?',
+                options: ['-4', '-3', '3', '5'], correctIndex: 0,
+                explanation: 'The vertex occurs at $x = -\\frac{b}{2a} = 3$. Then $f(3) = 9 - 18 + 5 = -4$.'
+            },
+            {
+                id: 'q8', section: 'Math', domain: 'Advanced Math', difficulty: 'Medium',
+                passage: '',
+                question: 'What is the positive solution to the equation $x^2 - 5x - 14 = 0$?',
+                options: ['-2', '2', '7', '14'], correctIndex: 2,
+                explanation: 'Factor the equation: $(x - 7)(x + 2) = 0$, so $x = 7$ or $x = -2$. The positive solution is $7$.'
+            },
+            {
+                id: 'q9', section: 'Math', domain: 'Advanced Math', difficulty: 'Medium',
+                passage: '',
+                question: 'A bacteria culture starts with $200$ bacteria and doubles every $3$ hours. The number of bacteria $P$ after $t$ hours is given by $P(t) = 200 \\cdot 2^{t/3}$. How many bacteria are in the culture after $12$ hours?',
+                options: ['2400', '3200', '4800', '6400'], correctIndex: 1,
+                explanation: 'Substitute $t = 12$: $P(12) = 200 \\cdot 2^{4} = 200 \\cdot 16 = 3200$.'
+            },
+            {
+                id: 'q10', section: 'Math', domain: 'Advanced Math', difficulty: 'Hard',
+                passage: '',
+                question: 'The system of equations $y = x^2 - 4$ and $y = 2x - 1$ has two solutions $(x, y)$. What is the product of the $x$-coordinates of these two solutions?',
+                options: ['-1', '2', '3', '-3'], correctIndex: 3,
+                explanation: '$x^2 - 2x - 3 = 0 \\Rightarrow (x - 3)(x + 1) = 0 \\Rightarrow x = 3$ or $-1$. Product is $-3$.'
+            },
+            {
+                id: 'q11', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Easy',
+                passage: '',
+                question: 'The perimeter of an isosceles triangle is $73$ inches. Each of the two congruent sides of the triangle has a length of $24$ inches. What is the length, in inches, of the third side?',
+                options: ['21', '24', '25', '49'], correctIndex: 2,
+                explanation: '$73 - (24 + 24) = 25$.'
+            },
+            {
+                id: 'q12', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: '$$y = x^2 + 5$$\n$$x = 7$$',
+                question: 'The graphs of the given equations in the $xy$-plane intersect at the point $(x, y)$. What is the value of $y$?',
+                options: ['12', '19', '49', '54'], correctIndex: 3,
+                explanation: '$y = 7^2 + 5 = 54$.'
+            },
+            {
+                id: 'q13', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Easy',
+                passage: '',
+                question: 'In a right triangle, the measure of one of the acute angles is $31^\\circ$. What is the measure, in degrees, of the other acute angle?',
+                options: ['31', '59', '62', '149'], correctIndex: 1,
+                explanation: '$90^\\circ - 31^\\circ = 59^\\circ$.'
+            },
+            {
+                id: 'q14', section: 'Math', domain: 'Algebra', difficulty: 'Easy',
+                passage: '$$16x = 13x + 15$$',
+                question: 'If $16x = 13x + 15$, what is the value of $5x$?',
+                options: ['5', '15', '25', '75'], correctIndex: 2,
+                explanation: '$3x = 15 \\Rightarrow x = 5 \\Rightarrow 5x = 25$.'
+            },
+            {
+                id: 'q15', section: 'Math', domain: 'Algebra', difficulty: 'Easy',
+                passage: '$$f(t) = 11t + 6$$',
+                question: 'The function $f$ defined by $f(t) = 11t + 6$ gives the estimated length, in inches, of a pothos plant $t$ months after Malcolm purchased it. Which of the following is the best interpretation of $6$ in this context?',
+                options: [
+                    'The estimated length of the pothos plant was $6$ inches when Malcolm purchased it.',
+                    'The pothos plant is expected to grow to a maximum length of $6$ inches.',
+                    'The pothos plant is expected to grow $6$ inches each month.',
+                    'Malcolm will keep the pothos plant for $6$ months.'
+                ], correctIndex: 0,
+                explanation: 'At $t = 0$, $f(0) = 6$, which is the initial length when purchased.'
+            },
+            {
+                id: 'q16', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: '$$y = 22^x$$',
+                question: 'Which table gives three values of $x$ and their corresponding values of $y$ for the given exponential equation?',
+                options: [
+                    '$x=0 \\Rightarrow y=0$; $x=1 \\Rightarrow y=22$; $x=2 \\Rightarrow y=10,648$',
+                    '$x=0 \\Rightarrow y=22$; $x=1 \\Rightarrow y=22$; $x=2 \\Rightarrow y=44$',
+                    '$x=0 \\Rightarrow y=1$; $x=1 \\Rightarrow y=22$; $x=2 \\Rightarrow y=484$',
+                    '$x=0 \\Rightarrow y=1$; $x=1 \\Rightarrow y=22$; $x=2 \\Rightarrow y=44$'
+                ], correctIndex: 2,
+                explanation: '$22^0 = 1$, $22^1 = 22$, $22^2 = 484$.'
+            },
+            {
+                id: 'q17', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Easy',
+                passage: 'A scatterplot in the $xy$-plane shows a line of best fit passing near $(0, 12.5)$ and $(14, 1.3)$.',
+                question: 'Which of the following is closest to the slope of the line of best fit shown?',
+                options: ['-2.4', '-0.8', '0.8', '2.4'], correctIndex: 1,
+                explanation: 'The line decreases. Slope $= \\frac{1.3 - 12.5}{14 - 0} = \\frac{-11.2}{14} = -0.8$.'
+            },
+            {
+                id: 'q18', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: '',
+                question: 'The graph of the exponential function $f$ in the $xy$-plane, where $y = f(x)$, has a $y$-intercept of $(0, 25)$. Which of the following must be true?',
+                options: ['$f(0) = 0$', '$f(25) = 0$', '$f(25) = 25$', '$f(0) = 25$'], correctIndex: 3,
+                explanation: 'A $y$-intercept at $(0, 25)$ means $f(0) = 25$.'
+            },
+            {
+                id: 'q19', section: 'Math', domain: 'Algebra', difficulty: 'Medium',
+                passage: 'A dashed boundary line in the $xy$-plane passes through $(0, 11)$ and $(1, 19)$ with shading below.',
+                question: 'The shaded region shown represents the solutions to which inequality?',
+                options: ['$2y > 16x + 22$', '$2y > -16x + 22$', '$2y < 16x + 22$', '$2y < -16x + 22$'], correctIndex: 2,
+                explanation: '$2y < 16x + 22 \\Rightarrow y < 8x + 11$.'
+            },
+            {
+                id: 'q20', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: 'For function $f$: $x=1 \\Rightarrow f(x)=2,000$; $x=2 \\Rightarrow f(x)=400$; $x=3 \\Rightarrow f(x)=80$; $x=4 \\Rightarrow f(x)=16$.',
+                question: 'Which of the following could describe this function?',
+                options: ['Decreasing exponential', 'Increasing exponential', 'Decreasing linear', 'Increasing linear'], correctIndex: 0,
+                explanation: 'Each step multiplies by $\\frac{1}{5}$, so it is decreasing exponential.'
+            },
+            {
+                id: 'q21', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Easy',
+                passage: '',
+                question: 'A random sample of $360$ items estimates $8.5\\%$ defective with margin of error $2.88\\%$. Which conclusion is most appropriate?',
+                options: [
+                    '$2.88\\%$ of the items are defective.',
+                    'It is plausible that between $5.62\\%$ and $11.38\\%$ of the items are defective.',
+                    '$8.5\\%$ of the items are defective.',
+                    'It is plausible that more than $11.38\\%$ of the items are defective.'
+                ], correctIndex: 1,
+                explanation: '$8.5\\% \\pm 2.88\\%$ gives $5.62\\%$ to $11.38\\%$.'
+            },
+            {
+                id: 'q22', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: '$$f(x) = x + 4$$\n$$g(x) = 4x$$',
+                question: 'If $f(x) = x + 4$ and $g(x) = 4x$, what is the value of $5f(2) - g(2)$?',
+                options: ['-2', '6', '20', '22'], correctIndex: 3,
+                explanation: '$5(6) - 8 = 22$.'
+            },
+            {
+                id: 'q23', section: 'Math', domain: 'Algebra', difficulty: 'Medium',
+                passage: '$$\\frac{1}{4}x - 24 = 6y$$\n$$\\frac{3}{4}x - 13 = -6y$$',
+                question: 'The solution to the given system of equations is $(x, y)$. What is the value of $x$?',
+                options: ['25', '37', '48', '74'], correctIndex: 1,
+                explanation: 'Add equations: $x - 37 = 0 \\Rightarrow x = 37$.'
+            },
+            {
+                id: 'q24', section: 'Math', domain: 'Algebra', difficulty: 'Easy',
+                passage: 'Salt (grams) and water (liters): $(259, 7)$, $(296, 8)$, $(333, 9)$.',
+                question: 'Which equation represents this linear relationship?',
+                options: ['$y = \\frac{1}{74}x$', '$y = \\frac{1}{37}x$', '$y = 37x$', '$y = 74x$'], correctIndex: 1,
+                explanation: '$x = 37y \\Rightarrow y = \\frac{1}{37}x$.'
+            },
+            {
+                id: 'q25', section: 'Math', domain: 'Advanced Math', difficulty: 'Medium',
+                passage: '$$(2x - 4)(x - 3)(x - 7) = 0$$',
+                question: 'What is the sum of the solutions to the given equation?',
+                options: ['-14', '-12', '12', '14'], correctIndex: 2,
+                explanation: 'Solutions are $2, 3, 7$; sum is $12$.'
+            },
+            {
+                id: 'q26', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Medium',
+                passage: 'Circle A: $x^2 + (y - 2)^2 = 7$\nCircle B: $(x - 2)^2 + y^2 = 7$',
+                question: 'Which translation of Circle A results in Circle B?',
+                options: ['$2$ units left', '$2$ units right', '$2$ units left and $2$ units up', '$2$ units right and $2$ units down'], correctIndex: 3,
+                explanation: 'Center moves from $(0, 2)$ to $(2, 0)$: $2$ right and $2$ down.'
+            },
+            {
+                id: 'q27', section: 'Math', domain: 'Algebra', difficulty: 'Medium',
+                passage: 'Line $j$ passes through $(0, 16), (1, 20), (2, 24)$. Line $k$ is $y = 8x$.',
+                question: 'At what point $(x, y)$ do lines $j$ and $k$ intersect?',
+                options: ['$(4, 32)$', '$(4, 68)$', '$(5, 40)$', '$(5, 36)$'], correctIndex: 0,
+                explanation: '$8x = 4x + 16 \\Rightarrow x = 4, y = 32$.'
+            },
+            {
+                id: 'q28', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Medium',
+                passage: '',
+                question: 'A right rectangular prism has a square base of area $484\\text{ cm}^2$ and volume $3,388\\text{ cm}^3$. What is the area of one lateral face?',
+                options: ['616', '605', '154', '7'], correctIndex: 2,
+                explanation: 'Base side $= 22$, height $= 7$, lateral face area $= 22 \\times 7 = 154$.'
+            },
+            {
+                id: 'q29', section: 'Math', domain: 'Advanced Math', difficulty: 'Medium',
+                passage: '',
+                question: 'A wood bison population doubles from end of $1994$ to end of $1998$ and is $\\approx 175$ at end of $1995$. Which equation models $P$ after $t$ years?',
+                options: ['$P = 147(2)^{\\frac{t}{4}}$', '$P = 147(2)^{4t}$', '$P = 175(2)^{\\frac{t}{4}}$', '$P = 175(2)^{4t}$'], correctIndex: 0,
+                explanation: '$P_0(2)^{1/4} = 175 \\Rightarrow P_0 \\approx 147$, period is $4$ years.'
+            },
+            {
+                id: 'q30', section: 'Math', domain: 'Advanced Math', difficulty: 'Medium',
+                passage: '$$x^2 - 14x = p$$',
+                question: 'If a solution is $7 + \\sqrt{86}$, what is the value of integer $p$?',
+                options: ['-37', '14', '37', '86'], correctIndex: 2,
+                explanation: '$(7 + \\sqrt{86})^2 - 14(7 + \\sqrt{86}) = 86 - 49 = 37$.'
+            },
+            {
+                id: 'q31', section: 'Math', domain: 'Advanced Math', difficulty: 'Medium',
+                passage: '$$(x + 2)^2 + 4(x + 2) + 4 = 0$$',
+                question: 'How many distinct real solutions does the given equation have?',
+                options: ['Exactly one', 'Exactly two', 'Infinitely many', 'Zero'], correctIndex: 0,
+                explanation: '$((x+2)+2)^2 = 0 \\Rightarrow x = -4$ (one real solution).'
+            },
+            {
+                id: 'q32', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Hard',
+                passage: '',
+                question: '$474$ is $1,450\\%$ of $(b + c)$, and $b$ is $58\\%$ of $c$. What is $b$?',
+                options: ['12', '20', '32', '47'], correctIndex: 0,
+                explanation: '$14.5(b+c) = 474$ and $b = 0.58c \\Rightarrow b = 12$.'
+            },
+            {
+                id: 'q33', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Easy',
+                passage: 'Sunflower height increases by $10\\text{ cm}$ per week from $20\\text{ cm}$ at week $0$.',
+                question: 'What is the estimated height after $6$ weeks?',
+                options: ['6', '10', '20', '80'], correctIndex: 3,
+                explanation: '$20 + 6(10) = 80\\text{ cm}$.'
+            },
+            {
+                id: 'q34', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: 'A rational function crosses the $y$-axis at $(0, -6)$.',
+                question: 'What is the $y$-coordinate of the $y$-intercept?',
+                options: ['-12', '-6', '0', '6'], correctIndex: 1,
+                explanation: 'The $y$-coordinate is $-6$.'
+            },
+            {
+                id: 'q35', section: 'Math', domain: 'Algebra', difficulty: 'Easy',
+                passage: '',
+                question: 'Tiller uses $5.3$ oz oil/gal ($x$ gal) and lawnmower uses $4.0$ oz oil/gal ($y$ gal), total $18$ oz. Which equation fits?',
+                options: ['$x + y = 18$', '$\\frac{5.3}{x} + \\frac{4.0}{y} = 18$', '$5.3x + 4.0y = 18$', '$9.3(x + y) = 18$'], correctIndex: 2,
+                explanation: '$5.3x + 4.0y = 18$.'
+            },
+            {
+                id: 'q36', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Easy',
+                passage: '',
+                question: 'Dominique spent $\\$118$ out of a $\\$274$ budget. What is the maximum additional amount she can spend?',
+                options: ['\\$118', '\\$156', '\\$274', '\\$392'], correctIndex: 1,
+                explanation: '$274 - 118 = 156$.'
+            },
+            {
+                id: 'q37', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Easy',
+                passage: '',
+                question: 'A particle travels $12\\text{ cm}$ in $6\\text{ seconds}$. What is its speed in $\\text{cm/s}$?',
+                options: ['2', '6', '12', '72'], correctIndex: 0,
+                explanation: '$12 / 6 = 2\\text{ cm/s}$.'
+            },
+            {
+                id: 'q38', section: 'Math', domain: 'Algebra', difficulty: 'Easy',
+                passage: '$$6x + 1 = 55$$',
+                question: 'Which equation has the same solution as the given equation?',
+                options: ['$6x = -54$', '$6x = 1$', '$6x = 7$', '$6x = 54$'], correctIndex: 3,
+                explanation: 'Subtract $1$: $6x = 54$.'
+            },
+            {
+                id: 'q39', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Easy',
+                passage: 'Transversal $t$ intersects lines $r$ and $s$, with corresponding angle $26^\\circ$ and $x^\\circ$.',
+                question: 'Which condition proves lines $r$ and $s$ are parallel?',
+                options: ['$x < 26$', '$x = 26$', '$x > 26$', '$x - 26 = 360$'], correctIndex: 1,
+                explanation: 'Equal corresponding/alternate angles prove parallelism: $x = 26$.'
+            },
+            {
+                id: 'q40', section: 'Math', domain: 'Algebra', difficulty: 'Easy',
+                passage: '$$x^2 + 4x^2 + 5x + 7x$$',
+                question: 'Which expression is equivalent to $x^2 + 4x^2 + 5x + 7x$?',
+                options: ['$3x^2 + 12x$', '$4x^2 + 35x$', '$5x^2 + 12x$', '$9x^2 + 8x$'], correctIndex: 2,
+                explanation: 'Combine like terms: $5x^2 + 12x$.'
+            },
+            {
+                id: 'q41', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Easy',
+                passage: '',
+                question: 'What is the area of a rectangle with length $28\\text{ cm}$ and width $19\\text{ cm}$?',
+                options: ['47', '94', '532', '1,064'], correctIndex: 2,
+                explanation: '$28 \\times 19 = 532$.'
+            },
+            {
+                id: 'q42', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Easy',
+                passage: 'Parallel lines $r$ and $s$ cut by transversal $t$ with angle $44^\\circ$.',
+                question: 'What is the value of $x$?',
+                options: ['44', '46', '136', '180'], correctIndex: 0,
+                explanation: '$x = 44$.'
+            },
+            {
+                id: 'q43', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: '$$A(t) = 15(2)^t$$',
+                question: 'Which statement best interprets $A(7) = 1,920$?',
+                options: [
+                    '$1,920$ seconds after the area begins increasing, its area is $7$ pixels.',
+                    '$7$ seconds after the area begins increasing, its area is $1,920$ pixels.',
+                    '$0$ seconds after the area begins increasing, its area is $7$ pixels.',
+                    '$0$ seconds after the area begins increasing, its area is $1,920$ pixels.'
+                ], correctIndex: 1,
+                explanation: 'At $t=7$ seconds, area is $1,920$ pixels.'
+            },
+            {
+                id: 'q44', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Easy',
+                passage: '',
+                question: '$\\triangle ABC \\sim \\triangle DEF$, $\\angle B$ corresponds to $\\angle E$. If $\\cos B = \\frac{1}{58}$, what is $\\cos E$?',
+                options: ['$\\frac{1}{58}$', '$\\frac{1}{59}$', '$\\frac{57}{58}$', '$\\frac{58}{59}$'], correctIndex: 0,
+                explanation: 'Similar triangles have congruent corresponding angles, so $\\cos E = \\frac{1}{58}$.'
+            },
+            {
+                id: 'q45', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Easy',
+                passage: 'Temperature rises from $200^\\circ\\text{F}$ to $600^\\circ\\text{F}$ over $10$ hours.',
+                question: 'What is the best interpretation of the slope?',
+                options: [
+                    'Decreases by $\\approx 190^\\circ\\text{F}$/hr.',
+                    'Decreases by $\\approx 40^\\circ\\text{F}$/hr.',
+                    'Increases by $\\approx 190^\\circ\\text{F}$/hr.',
+                    'Increases by $\\approx 40^\\circ\\text{F}$/hr.'
+                ], correctIndex: 3,
+                explanation: '$(600 - 200)/10 = 40^\\circ\\text{F}$ per hour increase.'
+            },
+            {
+                id: 'q46', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: '$$f(x) = 3(x^3 - 1)$$',
+                question: 'What is the value of $f(2)$?',
+                options: ['7', '8', '21', '24'], correctIndex: 2,
+                explanation: '$3(8 - 1) = 21$.'
+            },
+            {
+                id: 'q47', section: 'Math', domain: 'Algebra', difficulty: 'Easy',
+                passage: '$$y = \\frac{1}{2}x + 8$$',
+                question: 'Line $j$ is parallel to $y = \\frac{1}{2}x + 8$. What is the slope of line $j$?',
+                options: ['-1/2', '1/2', '2', '8'], correctIndex: 1,
+                explanation: 'Parallel lines share the same slope $\\frac{1}{2}$.'
+            },
+            {
+                id: 'q48', section: 'Math', domain: 'Algebra', difficulty: 'Easy',
+                passage: 'Line passes through $(-5, 0)$ and $(0, 8)$.',
+                question: 'Which equation defines $f$?',
+                options: ['$f(x) = 1.60x + 8$', '$f(x) = 1.60x - 8$', '$f(x) = 0.63x + 8$', '$f(x) = 0.63x - 8$'], correctIndex: 0,
+                explanation: 'Slope $= 8/5 = 1.60$, $y$-intercept $= 8$.'
+            },
+            {
+                id: 'q49', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: '$$27x^2 = 27(9)$$',
+                question: 'What is the negative solution to the given equation?',
+                options: ['-9', '-3', '3', '9'], correctIndex: 1,
+                explanation: '$x^2 = 9 \\Rightarrow x = -3$.'
+            },
+            {
+                id: 'q50', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: '$$y = \\left(\\frac{8}{13}\\right)^{x+1}$$',
+                question: 'What is the $y$-intercept of the graph?',
+                options: ['$(8, 13)$', '$(0, 13)$', '$(0, 8)$', '$\\left(0, \\frac{8}{13}\\right)$'], correctIndex: 3,
+                explanation: 'At $x = 0$, $y = \\frac{8}{13}$.'
+            },
+            {
+                id: 'q51', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: '$$x > 0$$',
+                question: 'Which expression is equivalent to $(x)^{\\frac{1}{16}}$?',
+                options: ['$\\frac{1}{16} \\cdot x$', '$\\sqrt[16]{x}$', '$16 \\cdot x$', '$(x)^{16}$'], correctIndex: 1,
+                explanation: '$x^{1/16} = \\sqrt[16]{x}$.'
+            },
+            {
+                id: 'q52', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Easy',
+                passage: 'Data: $16, 4, 19, 16, 17, 6$.',
+                question: 'What is the range of the data set?',
+                options: ['12', '13', '15', '19'], correctIndex: 2,
+                explanation: '$19 - 4 = 15$.'
+            },
+            {
+                id: 'q53', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Easy',
+                passage: '',
+                question: 'Price increased from $\\$7$ to $\\$70$. What was the percent increase?',
+                options: ['10%', '63%', '90%', '900%'], correctIndex: 3,
+                explanation: '$(63/7) \\times 100\\% = 900\\%$.'
+            },
+            {
+                id: 'q54', section: 'Math', domain: 'Algebra', difficulty: 'Medium',
+                passage: '',
+                question: 'Which system of linear equations has infinitely many solutions?',
+                options: [
+                    '$4x + 6y = 12$ and $4x + 24y = 48$',
+                    '$x + 6y = 12$ and $x + 24y = 48$',
+                    '$x + 6y = 12$ and $4x + 24y = 48$',
+                    '$4x + 6y = 12$ and $x + 24y = 48$'
+                ], correctIndex: 2,
+                explanation: 'Multiplying $x + 6y = 12$ by $4$ gives $4x + 24y = 48$.'
+            },
+            {
+                id: 'q55', section: 'Math', domain: 'Algebra', difficulty: 'Medium',
+                passage: '',
+                question: 'River water ($60\\text{ mL}$, $x$ samples) + lake water ($10\\text{ mL}$, $2x$ samples) $\\ge 960\\text{ mL}$. Which inequality fits?',
+                options: ['$60(2x) + 10x \\le 960$', '$60(2x) + 10x \\ge 960$', '$60x + 10(2x) \\le 960$', '$60x + 10(2x) \\ge 960$'], correctIndex: 3,
+                explanation: '$60x + 10(2x) \\ge 960$.'
+            },
+            {
+                id: 'q56', section: 'Math', domain: 'Advanced Math', difficulty: 'Easy',
+                passage: '$$y = 7,300(0.86)^x$$',
+                question: 'What was the estimated value of the car at the time it was purchased ($x = 0$)?',
+                options: ['730', '6,278', '7,300', '8,600'], correctIndex: 2,
+                explanation: '$7,300(0.86)^0 = 7,300$.'
+            },
+            {
+                id: 'q57', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Easy',
+                passage: '',
+                question: 'Mass is $9.05\\text{ g}$ and volume is $10.0\\text{ cm}^3$. What is the density?',
+                options: ['90.5', '19.05', '10.05', '0.905'], correctIndex: 3,
+                explanation: '$9.05 / 10.0 = 0.905\\text{ g/cm}^3$.'
+            },
+            {
+                id: 'q58', section: 'Math', domain: 'Advanced Math', difficulty: 'Medium',
+                passage: '$$f(x) = (3x - 5)^2$$\n$$g(x) = 3(3x + 6)$$',
+                question: 'Which expression is equivalent to $f(x) + g(x)$?',
+                options: ['$9x^2 - 21x + 7$', '$9x^2 - 21x + 43$', '$9x^2 + 39x + 7$', '$27x^2 - 6x + 43$'], correctIndex: 1,
+                explanation: '$(9x^2 - 30x + 25) + (9x + 18) = 9x^2 - 21x + 43$.'
+            },
+            {
+                id: 'q59', section: 'Math', domain: 'Advanced Math', difficulty: 'Hard',
+                passage: '$$(4x + 7)^2 - 16(4x + 7) + 64 = 0$$',
+                question: 'If $x > 0$, what is the value of $x$?',
+                options: ['0.25', '0.5', '1.75', '3.25'], correctIndex: 0,
+                explanation: '$(4x + 7 - 8)^2 = 0 \\Rightarrow 4x = 1 \\Rightarrow x = 0.25$.'
+            },
+            {
+                id: 'q60', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Medium',
+                passage: '',
+                question: 'Circle with center $(7, 1)$ and radius $9$. Which equation represents it?',
+                options: ['$(x + 7)^2 + (y + 1)^2 = 81$', '$(x + 7)^2 + (y + 1)^2 = 9$', '$(x - 7)^2 + (y - 1)^2 = 81$', '$(x - 7)^2 + (y - 1)^2 = 9$'], correctIndex: 2,
+                explanation: '$(x - 7)^2 + (y - 1)^2 = 81$.'
+            },
+            {
+                id: 'q62', section: 'Math', domain: 'Algebra', difficulty: 'Medium',
+                passage: '$$6x + y = 19$$\n$$42x + 7y = 133$$',
+                question: 'How many solutions does the system have?',
+                options: ['Exactly one', 'Exactly two', 'Infinitely many', 'Zero'], correctIndex: 2,
+                explanation: 'Second equation is $7$ times the first.'
+            },
+            {
+                id: 'q63', section: 'Math', domain: 'Algebra', difficulty: 'Medium',
+                passage: '$$\\frac{9}{5}(x - 4) - 27 = \\frac{6}{5}(x - 4) + 21$$',
+                question: 'What is the value of $x - 4$?',
+                options: ['16', '48', '80', '144'], correctIndex: 2,
+                explanation: '$\\frac{3}{5}(x - 4) = 48 \\Rightarrow x - 4 = 80$.'
+            },
+            {
+                id: 'q64', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Hard',
+                passage: 'Total mass $111,143$ quettagrams; $x$-intercept near $(137.8, 0)$.',
+                question: 'Closest estimated mass of each M-type star?',
+                options: ['65,144', '45,999', '958', '807'], correctIndex: 3,
+                explanation: '$111,143 / 137.75 \\approx 807$.'
+            },
+            {
+                id: 'q65', section: 'Math', domain: 'Advanced Math', difficulty: 'Medium',
+                passage: '$$g(x) = \\frac{a - 19}{x^2} + 3$$',
+                question: 'Translated $4$ units up and $2$ units left to get $h(x)$. Which equation defines $h$?',
+                options: [
+                    '$h(x) = \\frac{a - 19}{x^2 + 2} + 7$',
+                    '$h(x) = \\frac{a - 19}{x^2 - 2} + 7$',
+                    '$h(x) = \\frac{a - 19}{(x + 2)^2} + 7$',
+                    '$h(x) = \\frac{a - 19}{(x - 2)^2} + 7$'
+                ], correctIndex: 2,
+                explanation: 'Replace $x$ with $(x + 2)$ and add $4$ to $3$.'
+            },
+            {
+                id: 'q66', section: 'Math', domain: 'Algebra', difficulty: 'Hard',
+                passage: 'Line $k$ has slope $m > 1$; perpendicular line $l$ passes through $(2, 5)$.',
+                question: 'Which point lies on line $l$?',
+                options: ['$\\left(3, 5 - \\frac{1}{m}\\right)$', '$\\left(3, 5 + \\frac{1}{m}\\right)$', '$(3, 5 - m)$', '$(3, 5 + m)$'], correctIndex: 0,
+                explanation: 'Slope of $l$ is $-\\frac{1}{m}$; at $x=3$, $y = 5 - \\frac{1}{m}$.'
+            },
+            {
+                id: 'q67', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Medium',
+                passage: '',
+                question: 'In $\\triangle PQR$, $PQ = 124$ and $QR = 126$. Which could NOT be $PR$?',
+                options: ['2', '3', '124', '125'], correctIndex: 0,
+                explanation: 'By triangle inequality, $2 < PR < 250$, so $2$ is impossible.'
+            },
+            {
+                id: 'q68', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Medium',
+                passage: '',
+                question: 'Similar rectangles $S$ and $R$ have side ratio $23:47$ and area ratio $529:r$. What is $r$?',
+                options: ['529', '1,081', '2,209', '4,418'], correctIndex: 2,
+                explanation: '$47^2 = 2,209$.'
+            },
+            {
+                id: 'q69', section: 'Math', domain: 'Algebra', difficulty: 'Hard',
+                passage: 'Line $j$ passes through $\\left(0, \\frac{9}{38}\\right)$ and $\\left(\\frac{76}{k}, -\\frac{6}{k} + \\frac{9}{38}\\right)$.',
+                question: 'What is the $x$-coordinate of the $x$-intercept of line $j$?',
+                options: ['$\\frac{3k}{76}$', '$6k$', '$\\frac{9}{38}$', '$3$'], correctIndex: 3,
+                explanation: 'Slope $= -\\frac{3}{38}$; setting $y=0$ gives $x = 3$.'
+            },
+            {
+                id: 'q71', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Medium',
+                passage: '14 salmon weights ($70\\text{–}95$ lb); a $35$-lb weight is added.',
+                question: 'Which measure must decrease: I. Median, II. Mean?',
+                options: ['I only', 'II only', 'I and II', 'Neither I nor II'], correctIndex: 1,
+                explanation: 'Adding a much smaller value $35$ lowers the mean (II).'
+            },
+            {
+                id: 'q72', section: 'Math', domain: 'Algebra', difficulty: 'Medium',
+                passage: '',
+                question: 'Equipment rental costs $\\$390$ for day 1 and $\\$195$ per additional day. Equation for $x$ days?',
+                options: ['$y = 390x + 195$', '$y = 195x + 195$', '$y = 390x - 195$', '$y = 195x + 390$'], correctIndex: 1,
+                explanation: '$390 + 195(x - 1) = 195x + 195$.'
+            },
+            {
+                id: 'q73', section: 'Math', domain: 'Advanced Math', difficulty: 'Hard',
+                passage: '$$\\frac{42}{p} = \\frac{42}{q} - \\frac{42}{r} - \\frac{42}{s}$$',
+                question: 'Which expression is equivalent to $q$?',
+                options: ['$\\frac{prs}{pr + ps + rs}$', '$\\frac{prs}{42p + 42r + 42s}$', '$p + r + s$', '$42(p + r + s)$'], correctIndex: 0,
+                explanation: '$\\frac{1}{q} = \\frac{1}{p} + \\frac{1}{r} + \\frac{1}{s} \\Rightarrow q = \\frac{prs}{pr + ps + rs}$.'
+            },
+            {
+                id: 'q74', section: 'Math', domain: 'Advanced Math', difficulty: 'Hard',
+                passage: '$$\\sqrt{486 + 44\\sqrt{2}}$$',
+                question: 'Equal to $r + p^{1/2}$ with integers $r, p > 0$. What is $r + p$?',
+                options: ['18', '24', '26', '30'], correctIndex: 1,
+                explanation: '$(22 + \\sqrt{2})^2 = 486 + 44\\sqrt{2} \\Rightarrow r=22, p=2 \\Rightarrow r+p = 24$.'
+            },
+            {
+                id: 'q75', section: 'Math', domain: 'Problem-Solving & Data', difficulty: 'Medium',
+                passage: '',
+                question: 'Population $+20\\%$ in 2022, then $+17\\%$ in 2023. Ratio of 2021 to 2023 ($t$) is closest to?',
+                options: ['0.712', '0.730', '1.370', '1.404'], correctIndex: 0,
+                explanation: '$1 / (1.20 \\times 1.17) = 1 / 1.404 \\approx 0.712$.'
+            },
+            {
+                id: 'q76', section: 'Math', domain: 'Geometry & Trigonometry', difficulty: 'Hard',
+                passage: 'In right $\\triangle XYZ$, $\\overline{YR} \\perp \\overline{XZ}$, $\\sin a^\\circ = \\frac{12}{13}$.',
+                question: 'What is the value of $\\tan b^\\circ$?',
+                options: ['12/5', '5/12', '13/12', '12/13'], correctIndex: 0,
+                explanation: 'Since $\\sin a^\\circ = \\frac{12}{13}$, $\\cos a^\\circ = \\frac{5}{13}$ and $\\tan b^\\circ = \\frac{12}{5}$.'
+            }
+        ];
+
+        // --- ORIGINAL ALGEBRA QUESTION BANK: 90 savol har bir kichik mavzuda ---
+        // Savollar avtomatik parametrlar bilan tuzilgan; kitobdan ko'chirilmagan.
+        function fmtX(c) { return c === 1 ? 'x' : (c === -1 ? '-x' : c + 'x'); }
+        function makeAlgebraQuestion(topic, i, slot = i) {
+            const difficulty = slot < 30 ? 'Easy' : (slot < 60 ? 'Medium' : 'Hard');
+            const level = difficulty === 'Easy' ? 1 : difficulty === 'Medium' ? 2 : 3;
+            const a = 2 + (i * 3) % (4 + level * 2);
+            const x = 2 + (i * 7) % (5 + level * 4);
+            const b = 1 + (i * 5) % (8 + level * 5);
+            const c = a*x+b;
+            let passage='', question='', answer=0, explanation=''; let exprConst=0, exprQ=0;
+            if (topic === 'Linear equations in one variable') {
+                const rhs = c;
+                passage = `Solve the equation: $${a}x + ${b} = ${rhs}$.`;
+                question = 'What is the value of x?'; answer=x;
+                explanation = `Subtract ${b} from both sides: ${a}x = ${rhs-b}. Divide by ${a}: x = ${x}.`;
+            } else if (topic === 'Linear equations in two variables') {
+                const m = 1 + (i*2)%(3+level*2), intercept = (i*3)%9-3, xv=1+(i*5)%(5+level*3);
+                const y=m*xv+intercept; const sfx = intercept<0 ? ` - ${-intercept}` : (intercept>0 ? ` + ${intercept}` : '');
+                passage=`The equation $y=${fmtX(m)}${sfx}$ is given.`;
+                question=`What is the value of y when x = ${xv}?`; answer=y;
+                explanation=`Substitute x = ${xv}: y = ${m}(${xv})${sfx} = ${y}.`;
+            } else if (topic === 'Systems of linear equations') {
+                const xv=2+(i*3)%(5+level*3), yv=1+(i*5)%(4+level*3), t=Math.floor(i/3)%4;
+                if (t===0) { passage=`The system is $x+y=${xv+yv}$ and $x-y=${xv-yv}$.`; question='What is the value of x?'; answer=xv; explanation=`Add the equations: 2x = ${2*xv}. Therefore x = ${xv}.`; }
+                else if (t===1) { passage=`The system is $x+y=${xv+yv}$ and $x-y=${xv-yv}$.`; question='What is the value of y?'; answer=yv; explanation=`Subtract the second equation from the first: 2y = ${2*yv}. Therefore y = ${yv}.`; }
+                else if (t===2) { passage=`The system is $2x+y=${2*xv+yv}$ and $x-y=${xv-yv}$.`; question='What is the value of x?'; answer=xv; explanation=`Add the equations: 3x = ${3*xv}. Therefore x = ${xv}.`; }
+                else { passage=`The system is $x+2y=${xv+2*yv}$ and $x-y=${xv-yv}$.`; question='What is the value of y?'; answer=yv; explanation=`Subtract the second equation from the first: 3y = ${3*yv}. Therefore y = ${yv}.`; }
+            } else if (topic === 'Linear functions') {
+                const m=1+(i*3)%(4+level*2), x1=1+(i%5), y1=(i*2)%9-2, x2=x1+2, y2=y1+2*m, target=x2+1, val=y1+m*(target-x1);
+                passage=`A linear function f passes through (${x1}, ${y1}) and (${x2}, ${y2}).`;
+                question=`What is the value of f(${target})?`; answer=val;
+                explanation=`The slope is (${y2} - ${y1}) / (${x2} - ${x1}) = ${m}. Moving from x = ${x1} to x = ${target} increases x by ${target-x1}, so f(${target}) = ${y1} + ${m}(${target-x1}) = ${val}.`;
+            } else if (topic === 'Linear inequalities') {
+                const bound=2+(i*7)%(7+level*4), coef=1+(i*2)%(4+level*2), shift=1+(i*3)%9;
+                const rhs=coef*bound+shift;
+                passage=`Solve the inequality: $${fmtX(coef)} + ${shift} < ${rhs+coef}$.`;
+                question='Which inequality is equivalent?'; answer=bound+1;
+                explanation=`Subtract ${shift}: ${fmtX(coef)} < ${rhs+coef-shift}. Divide by ${coef}: x < ${bound+1}.`;
+                // Encode the boundary as an answer value; options are displayed as inequalities below.
+            } else {
+                const k=2+(i*3)%(4+level*2), p=1+(i*5)%(5+level*3), q=1+(i*7)%(5+level*3);
+                let r=(i*2)%9-3; if (r===0) r=2; if (k*p+r<3) r=Math.abs(r)+1;
+                const rTxt = r<0 ? ` - ${fmtX(-r)}` : ` + ${fmtX(r)}`;
+                answer=k*p+r; exprConst=k*q; exprQ=q;
+                passage=`Which expression is equivalent to $${k}(${fmtX(p)} + ${q})${rTxt}$?`;
+                question='Choose the simplified expression.';
+                explanation=`Distribute ${k}: ${fmtX(k*p)} + ${k*q}${rTxt}. Combine the x-terms: ${fmtX(k*p)}${r<0?' - ':' + '}${fmtX(Math.abs(r))} = ${fmtX(answer)}. So the expression is ${fmtX(answer)} + ${k*q}.`;
+            }
+            let options, correctText;
+            if (topic === 'Linear inequalities') {
+                correctText=`x < ${answer}`; options=[`x > ${answer}`,`x < ${answer}`,`x < ${answer-1}`,`x > ${answer-1}`];
+            } else if (topic === 'Equivalent expressions') {
+                correctText=`${fmtX(answer)} + ${exprConst}`;
+                options=[`${fmtX(answer+1)} + ${exprConst}`,correctText,`${fmtX(answer)} - ${exprConst}`,`${fmtX(answer)} + ${exprQ}`];
+            } else {
+                correctText=String(answer); const candidates=[answer+2,answer-1,answer+1,answer+4];
+                options=[String(candidates[0]),String(candidates[1]),String(candidates[2]),String(candidates[3])];
+                const pos=(i*7)%4; options[pos]=correctText;
+            }
+            if (topic === 'Linear inequalities' || topic === 'Equivalent expressions') { const pos=(i*7)%4; options=[...options]; options.splice(pos,0,options.splice(1,1)[0]); }
+            const correctIndex=options.indexOf(correctText);
+            return {id:`alg_${topic.toLowerCase().replace(/[^a-z]+/g,'_')}_${slot+1}`,section:'Math',domain:'Algebra',topic,difficulty,passage,question,options,correctIndex,explanation};
+        }
+        const ALGEBRA_TOPICS = ['Linear equations in one variable','Linear equations in two variables','Systems of linear equations','Linear functions','Linear inequalities','Equivalent expressions'];
+        for (const topic of ALGEBRA_TOPICS) {
+            // Takrorlanuvchi savollar qo'shilmaydi
+            const seen = new Set(); let slot = 0;
+            for (let i = 0; i < 600 && slot < 90; i++) {
+                const q = makeAlgebraQuestion(topic, i, slot);
+                const key = q.passage + '|' + q.question;
+                if (seen.has(key)) continue;
+                seen.add(key); SAT_QUESTIONS.push(q); slot++;
+            }
+        }
+
+        // --- FIXED SAT PRACTICE MOCKS (22 savoldan, Easy -> Hard tartibida) ---
+        const MOCK_SETS = [
+            { title: "Practice Mock 1", ids: ['q6', 'q12', 'q17', 'q22', 'q24', 'q37', 'q39', 'q44', 'q46', 'q47', 'q53', 'q56', 'q9', 'q26', 'q27', 'q30', 'q62', 'q67', 'q71', 'q32', 'q59', 'q69'] },
+            { title: "Practice Mock 2", ids: ['q14', 'q16', 'q21', 'q34', 'q35', 'q41', 'q45', 'q48', 'q49', 'q57', 'q51', 'q1', 'q25', 'q28', 'q31', 'q54', 'q63', 'q68', 'q75', 'q2', 'q64', 'q73'] },
+            { title: "Practice Mock 3", ids: ['q4', 'q7', 'q11', 'q15', 'q18', 'q33', 'q38', 'q42', 'q43', 'q50', 'q52', 'q3', 'q19', 'q29', 'q55', 'q58', 'q60', 'q72', 'q5', 'q66', 'q74', 'q76'] },
+        ];
+
+        function startFixedMock(i) {
+            const set = MOCK_SETS[i];
+            const list = set.ids.map(id => SAT_QUESTIONS.find(q => q.id === id)).filter(Boolean);
+            // Haqiqiy Digital SAT moduli: 22 savol = 35 daqiqa
+            startPracticeSession({ customList: list, label: set.title, timeSec: Math.round(list.length * 35 * 60 / 22) });
+        }
+
+        // --- STATE ---
+        let state = {
+            profile: { name: "Do'stim", target: 780, dailyGoal: 10, streak: 0 },
+            solvedIds: [],
+            mistakeIds: [],
+            savedIds: [],
+            history: [],
+            domainStats: {
+                'Geometry & Trigonometry': { correct: 0, total: 0 },
+                'Advanced Math': { correct: 0, total: 0 },
+                'Algebra': { correct: 0, total: 0 },
+                'Problem-Solving & Data': { correct: 0, total: 0 }
+            }
+        };
+
+        // Test Session State
+        let sessionQs = [];
+        let sessionLabel = 'SAT Math';
+        let qIdx = 0;
+        let answers = {};
+        let flags = {};
+        let eliminated = {};
+        let reviewMode = false;
+        let timerSec = 900;
+        let timerId = null;
+        let timerShown = true;
+        let currentResult = null;
+        let sessionKind = 'practice';
+
+        // Desmos State
+        let desmosCalc = null;
+        let desmosBig = false;
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initTelegram();
+            loadState();
+            updateUI();
+            renderBankPage();
+            initDraggableDesmos();
+            renderMath();
+        });
+
+        // --- TELEGRAM MINI APP ---
+        const TG = (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData !== undefined) ? window.Telegram.WebApp : null;
+        const STORE_KEY = 'satmathly_v2_state';
+
+        function tgFirstName() {
+            try { return (TG && TG.initDataUnsafe && TG.initDataUnsafe.user && TG.initDataUnsafe.user.first_name) || ''; } catch (e) { return ''; }
+        }
+
+        function initTelegram() {
+            if (!TG) return;
+            try {
+                TG.ready();
+                TG.expand();
+                if (TG.setHeaderColor) TG.setHeaderColor('#100f29');
+                if (TG.setBackgroundColor) TG.setBackgroundColor('#100f29');
+                if (TG.disableVerticalSwipes) TG.disableVerticalSwipes();
+            } catch (e) {}
+        }
+
+        // Telegram CloudStorage: value limit ~4096 belgi, shuning uchun bo'laklarga bo'lib saqlaymiz
+        const CLOUD_CHUNK = 3500;
+        let cloudTimer = null;
+        function cloudSave(json) {
+            if (!TG || !TG.CloudStorage) return;
+            clearTimeout(cloudTimer);
+            cloudTimer = setTimeout(() => {
+                try {
+                    const parts = [];
+                    for (let i = 0; i < json.length; i += CLOUD_CHUNK) parts.push(json.slice(i, i + CLOUD_CHUNK));
+                    if (parts.length > 20) return; // juda katta bo'lsa, faqat localStorage
+                    TG.CloudStorage.setItem('sm_n', String(parts.length));
+                    parts.forEach((p, i) => TG.CloudStorage.setItem('sm_' + i, p));
+                } catch (e) {}
+            }, 1200);
+        }
+        function cloudLoad(cb) {
+            if (!TG || !TG.CloudStorage) return cb(null);
+            try {
+                TG.CloudStorage.getItem('sm_n', (err, n) => {
+                    const count = parseInt(n, 10);
+                    if (err || !count) return cb(null);
+                    const keys = Array.from({ length: count }, (_, i) => 'sm_' + i);
+                    TG.CloudStorage.getItems(keys, (err2, vals) => {
+                        if (err2 || !vals) return cb(null);
+                        const json = keys.map(k => vals[k] || '').join('');
+                        cb(json || null);
+                    });
+                });
+            } catch (e) { cb(null); }
+        }
+
+        function applyState(parsed) {
+            state = { ...state, ...parsed, profile: { ...state.profile, ...(parsed.profile || {}) } };
+        }
+
+        function loadState() {
+            let hadLocal = false;
+            try {
+                const raw = localStorage.getItem(STORE_KEY);
+                if (raw) { applyState(JSON.parse(raw)); hadLocal = true; }
+            } catch (e) {}
+            // Birinchi kirishda ismni Telegram'dan olamiz
+            if (!hadLocal && tgFirstName()) state.profile.name = tgFirstName();
+            // Agar qurilmada ma'lumot bo'lmasa, Telegram bulutidan tiklaymiz
+            if (!hadLocal) {
+                cloudLoad(json => {
+                    if (!json) return;
+                    try {
+                        applyState(JSON.parse(json));
+                        try { localStorage.setItem(STORE_KEY, json); } catch (e) {}
+                        updateUI();
+                    } catch (e) {}
+                });
+            }
+        }
+
+        function saveState() {
+            let json = '';
+            try { json = JSON.stringify(state); } catch (e) {}
+            try { localStorage.setItem(STORE_KEY, json); } catch (e) {}
+            if (json) cloudSave(json);
+            updateUI();
+        }
+
+        function renderMath(el = document.body) {
+            if (typeof renderMathInElement === 'function') {
+                renderMathInElement(el, {
+                    delimiters: [
+                        { left: '$$', right: '$$', display: true },
+                        { left: '$', right: '$', display: false }
+                    ],
+                    throwOnError: false
+                });
+            }
+        }
+
+        function navigateTo(pageKey) {
+            document.querySelectorAll('.page-view').forEach(p => p.classList.add('hidden'));
+            const target = document.getElementById(`page-${pageKey}`);
+            if (target) target.classList.remove('hidden');
+
+            const titles = {
+                home: 'Bosh sahifa',
+                test: 'Mashq jarayoni',
+                bank: 'Savollar banki',
+                mock: 'Mock testlar',
+                mistakes: 'Xatolar',
+                saved: 'Saqlanganlar',
+                results: 'Natijalar',
+                ranking: 'Reyting',
+                profile: 'Profil',
+                live: 'Jonli dars',
+                books: 'Kitoblar',
+                homework: 'Testlar va uyga vazifa',
+                materials: 'Imtihon materiallari'
+            };
+            document.getElementById('top-page-title').textContent = titles[pageKey] || 'SATMathly';
+
+            document.querySelectorAll('.side-link').forEach(btn => {
+                const active = btn.dataset.nav === pageKey;
+                const layout = btn.dataset.nav === 'bank' ? 'side-between' : 'space-x-3';
+                btn.className = active
+                    ? 'side-link is-active ' + layout + ' w-full flex items-center px-3.5 py-2 rounded-xl text-sm font-semibold transition-all bg-lilac-500 text-white shadow-md shadow-lilac-500/20'
+                    : 'side-link ' + layout + ' w-full flex items-center px-3.5 py-2 rounded-xl text-sm font-medium transition-all text-slate-300 hover:bg-navy-850 hover:text-white';
+            });
+
+            if (pageKey === 'bank') renderBankPage();
+            if (pageKey === 'mistakes') renderMistakesPage();
+            if (pageKey === 'saved') renderSavedPage();
+            if (pageKey === 'results') renderResultsPage();
+            if (pageKey === 'ranking') renderRankingPage();
+            if (pageKey === 'profile') fillProfileForm();
+
+            closeMobileSidebar();
+            renderMath(target);
+        }
+
+        function toggleMobileSidebar() {
+            const sb = document.getElementById('sidebar');
+            const bd = document.getElementById('mobile-backdrop');
+            sb.classList.toggle('-translate-x-full');
+            bd.classList.toggle('hidden');
+        }
+
+        function closeMobileSidebar() {
+            document.getElementById('sidebar').classList.add('-translate-x-full');
+            document.getElementById('mobile-backdrop').classList.add('hidden');
+        }
+
+        function updateUI() {
+            document.getElementById('dashboard-user-name').textContent = state.profile.name;
+            document.getElementById('dashboard-target-score').textContent = state.profile.target;
+            document.getElementById('daily-goal-count').textContent = state.profile.dailyGoal;
+            document.getElementById('home-session-q-count').textContent = state.profile.dailyGoal;
+            document.getElementById('streak-count').textContent = `${state.profile.streak} kun`;
+            document.getElementById('sidebar-q-count').textContent = SAT_QUESTIONS.length;
+            document.getElementById('bank-total-label').textContent = SAT_QUESTIONS.length;
+
+            document.getElementById('kpi-solved-count').textContent = state.solvedIds.length;
+
+            let totalC = 0, totalQ = 0;
+            Object.values(state.domainStats).forEach(d => { totalC += d.correct; totalQ += d.total; });
+            const acc = totalQ > 0 ? Math.round((totalC / totalQ) * 100) : 0;
+            document.getElementById('kpi-accuracy').textContent = `${acc}%`;
+            document.getElementById('kpi-rank').textContent = state.history.length > 0 ? '#1' : '—';
+
+            // Weak topics
+            const geo = state.domainStats['Geometry & Trigonometry'];
+            const geoPct = geo.total > 0 ? Math.round((geo.correct / geo.total) * 100) : 0;
+            const geoErr = Math.max(0, geo.total - geo.correct);
+            document.getElementById('weak-geo-mistakes').textContent = `${geoErr} ta xato`;
+            document.getElementById('weak-geo-pct').textContent = `${geoPct}%`;
+
+            const adv = state.domainStats['Advanced Math'];
+            const advPct = adv.total > 0 ? Math.round((adv.correct / adv.total) * 100) : 0;
+            const advErr = Math.max(0, adv.total - adv.correct);
+            document.getElementById('weak-adv-mistakes').textContent = `${advErr} ta xato`;
+            document.getElementById('weak-adv-pct').textContent = `${advPct}%`;
+        }
+
+        // --- TEST ENGINE ---
+        function startPracticeSession({ count = 10, domain = 'All', difficulty = 'All', customList = null, label = 'SAT Mashq', timeSec = null }) {
+            let pool = customList ? [...customList] : SAT_QUESTIONS.filter(q => {
+                const okDom = domain === 'All' || q.domain === domain;
+                const okDiff = difficulty === 'All' || q.difficulty === difficulty;
+                return okDom && okDiff;
+            });
+
+            if (pool.length === 0) {
+                showToast("Bu filtr bo'yicha savollar topilmadi.", 'error');
+                return;
+            }
+
+            if (!customList) {
+                pool = pool.sort(() => Math.random() - 0.5).slice(0, Math.min(count, pool.length));
+            }
+
+            sessionQs = pool;
+            sessionKind = /^Practice Mock/i.test(label) || /Mock Test/i.test(label) ? 'mock' : 'practice';
+            sessionLabel = label;
+            qIdx = 0;
+            answers = {};
+            flags = {};
+            eliminated = {};
+            reviewMode = false;
+            timerSec = timeSec || sessionQs.length * 90;
+
+            navigateTo('test');
+            startTimer();
+            renderQuestion();
+        }
+
+        function startTimer() {
+            clearInterval(timerId);
+            updateTimerText();
+            timerId = setInterval(() => {
+                if (reviewMode) return clearInterval(timerId);
+                timerSec--;
+                updateTimerText();
+                if (timerSec <= 0) {
+                    clearInterval(timerId);
+                    finishTest();
+                }
+            }, 1000);
+        }
+
+        function updateTimerText() {
+            const m = Math.floor(Math.max(0, timerSec) / 60);
+            const s = Math.max(0, timerSec) % 60;
+            document.getElementById('test-timer').textContent = timerShown
+                ? `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`
+                : '••:••';
+        }
+
+        function toggleTimerVisibility() {
+            timerShown = !timerShown;
+            document.getElementById('timer-hide-btn').textContent = timerShown ? 'Yashirish' : "Ko'rsatish";
+            updateTimerText();
+        }
+
+        function renderQuestion() {
+            const q = sessionQs[qIdx];
+            document.getElementById('test-session-label').textContent = sessionLabel;
+            document.getElementById('test-q-domain').textContent = q.domain;
+            document.getElementById('test-q-num').textContent = qIdx + 1;
+            document.getElementById('test-q-difficulty').textContent = q.difficulty;
+
+            const passageEl = document.getElementById('test-q-passage');
+            passageEl.textContent = q.passage && q.passage.trim()
+                ? q.passage
+                : "Qo'shimcha matn yo'q. O'ng tarafdagi savolni yeching.";
+            document.getElementById('test-q-text').textContent = q.question;
+
+            const flagBtn = document.getElementById('test-flag-btn');
+            flagBtn.classList.toggle('border-amber-400', !!flags[qIdx]);
+            flagBtn.classList.toggle('text-amber-300', !!flags[qIdx]);
+            flagBtn.querySelector('span').textContent = flags[qIdx] ? 'Belgilangan' : 'Belgilar';
+
+            const isSaved = state.savedIds.includes(q.id);
+            const saveBtn = document.getElementById('test-save-btn');
+            saveBtn.innerHTML = `<i class="${isSaved ? 'fa-solid text-gold-400' : 'fa-regular'} fa-bookmark"></i><span>${isSaved ? 'Saqlangan' : 'Saqlash'}</span>`;
+
+            const optsBox = document.getElementById('test-options');
+            optsBox.innerHTML = '';
+            const letters = ['A', 'B', 'C', 'D'];
+
+            q.options.forEach((opt, i) => {
+                const picked = answers[qIdx] === i;
+                const elim = eliminated[`${qIdx}-${i}`];
+                const right = q.correctIndex === i;
+
+                let cls = 'border-navy-700 bg-navy-900 hover:border-lilac-500 text-slate-100';
+                if (reviewMode) {
+                    if (right) cls = 'border-emerald-400 bg-emerald-500/15 text-emerald-200';
+                    else if (picked) cls = 'border-rose-400 bg-rose-500/15 text-rose-200';
+                } else if (picked) {
+                    cls = 'border-lilac-500 bg-lilac-500/20 text-white ring-1 ring-lilac-500';
+                }
+
+                const row = document.createElement('div');
+                row.className = 'flex items-center space-x-2';
+                row.innerHTML = `
+                    <button onclick="pickAnswer(${i})" class="flex-1 text-left p-3.5 rounded-xl border transition flex items-center space-x-3 ${cls} ${elim && !reviewMode ? 'eliminated-option' : ''}">
+                        <span class="w-7 h-7 rounded-full border border-current/40 text-xs font-bold flex items-center justify-center shrink-0">${letters[i]}</span>
+                        <span class="text-sm font-medium">${escapeHTML(opt)}</span>
+                    </button>
+                    ${!reviewMode ? `
+                        <button onclick="elimOption(${i})" title="O'chirish" class="w-8 h-8 rounded-lg border border-navy-700 text-[11px] font-bold text-slate-400 hover:text-white shrink-0 ${elim ? 'bg-navy-700 text-white line-through' : ''}">${letters[i]}</button>
+                    ` : ''}
+                `;
+                optsBox.appendChild(row);
+            });
+
+            const expBox = document.getElementById('test-explanation-box');
+            if (reviewMode) {
+                expBox.classList.remove('hidden');
+                document.getElementById('test-explanation-text').textContent = q.explanation;
+            } else {
+                expBox.classList.add('hidden');
+            }
+
+            // Pills
+            const pills = document.getElementById('test-nav-pills');
+            pills.innerHTML = '';
+            sessionQs.forEach((item, idx) => {
+                let pStyle = 'bg-navy-850 border-navy-700 text-slate-400';
+                if (reviewMode) {
+                    pStyle = answers[idx] === item.correctIndex
+                        ? 'bg-emerald-500 border-emerald-500 text-navy-950'
+                        : 'bg-rose-500 border-rose-500 text-white';
+                } else if (flags[idx]) {
+                    pStyle = 'bg-amber-500/20 border-amber-400 text-amber-200';
+                } else if (answers[idx] !== undefined) {
+                    pStyle = 'bg-lilac-500 border-lilac-500 text-white';
+                }
+                const b = document.createElement('button');
+                b.onclick = () => { qIdx = idx; renderQuestion(); };
+                b.className = `w-7 h-7 rounded-lg border text-xs font-bold ${pStyle} ${idx === qIdx ? 'ring-2 ring-gold-400' : ''}`;
+                b.textContent = idx + 1;
+                pills.appendChild(b);
+            });
+
+            document.getElementById('prev-q-btn').disabled = qIdx === 0;
+            document.getElementById('next-q-btn').textContent = qIdx === sessionQs.length - 1
+                ? (reviewMode ? 'Bosh sahifa' : 'Yakunlash')
+                : 'Keyingi';
+
+            renderMath(document.getElementById('page-test'));
+        }
+
+        function pickAnswer(i) {
+            if (reviewMode) return;
+            answers[qIdx] = i;
+            delete eliminated[`${qIdx}-${i}`];
+            renderQuestion();
+        }
+
+        function elimOption(i) {
+            if (reviewMode) return;
+            const k = `${qIdx}-${i}`;
+            if (eliminated[k]) delete eliminated[k];
+            else {
+                eliminated[k] = true;
+                if (answers[qIdx] === i) delete answers[qIdx];
+            }
+            renderQuestion();
+        }
+
+        function toggleFlagQuestion() {
+            flags[qIdx] = !flags[qIdx];
+            renderQuestion();
+        }
+
+        function toggleSaveCurrentQuestion() {
+            const id = sessionQs[qIdx].id;
+            const idx = state.savedIds.indexOf(id);
+            if (idx >= 0) {
+                state.savedIds.splice(idx, 1);
+                showToast("Saqlanganlardan olib tashlandi.", 'info');
+            } else {
+                state.savedIds.push(id);
+                showToast("Savol saqlandi!", 'success');
+            }
+            saveState();
+            renderQuestion();
+        }
+
+        function prevQuestion() {
+            if (qIdx > 0) { qIdx--; renderQuestion(); }
+        }
+
+        function nextQuestion() {
+            if (qIdx < sessionQs.length - 1) {
+                qIdx++;
+                renderQuestion();
+            } else if (reviewMode) {
+                navigateTo('home');
+            } else {
+                confirmFinishTest();
+            }
+        }
+
+        function confirmFinishTest() {
+            if (reviewMode) return navigateTo('home');
+            openConfirmModal(
+                "Mashqni yakunlaysizmi?",
+                "Natijalar hisoblanadi va xatolar tahlil qilinadi.",
+                finishTest
+            );
+        }
+
+        function estimateMathScore(accuracy) {
+            // SATMathly practice estimate only; official SAT scoring is adaptive and not a direct percentage conversion.
+            const bands = [[0,200],[10,250],[20,310],[30,370],[40,430],[50,490],[60,550],[70,610],[80,670],[90,740],[100,800]];
+            for (let i = 1; i < bands.length; i++) {
+                if (accuracy <= bands[i][0]) {
+                    const [x0,y0] = bands[i-1], [x1,y1] = bands[i];
+                    return Math.round((y0 + (accuracy-x0)*(y1-y0)/(x1-x0))/10)*10;
+                }
+            }
+            return 800;
+        }
+
+        function finishTest() {
+            if (!sessionQs.length || reviewMode) return;
+            clearInterval(timerId);
+            let correct = 0, incorrect = 0, unanswered = 0;
+            const topicBreakdown = {};
+            const questionReview = sessionQs.map((q, idx) => {
+                const selected = answers[idx];
+                const isAnswered = selected !== undefined;
+                const isCorrect = isAnswered && selected === q.correctIndex;
+                if (isCorrect) correct++;
+                else if (isAnswered) incorrect++;
+                else unanswered++;
+                if (!topicBreakdown[q.domain]) topicBreakdown[q.domain] = { correct: 0, total: 0 };
+                topicBreakdown[q.domain].total++;
+                if (isCorrect) topicBreakdown[q.domain].correct++;
+
+                if (!state.solvedIds.includes(q.id)) state.solvedIds.push(q.id);
+                if (!isCorrect && !state.mistakeIds.includes(q.id)) state.mistakeIds.push(q.id);
+                if (isCorrect && state.mistakeIds.includes(q.id)) state.mistakeIds = state.mistakeIds.filter(id => id !== q.id);
+                if (!state.domainStats[q.domain]) state.domainStats[q.domain] = { correct: 0, total: 0 };
+                state.domainStats[q.domain].total++;
+                if (isCorrect) state.domainStats[q.domain].correct++;
+
+                return { id:q.id, question:q.question, passage:q.passage || '', options:q.options, domain:q.domain, difficulty:q.difficulty, selectedAnswer:isAnswered ? selected : null, correctIndex:q.correctIndex, isCorrect, explanation:q.explanation || '' };
+            });
+            const total = sessionQs.length;
+            const acc = total ? Math.round((correct / total) * 100) : 0;
+            const estScore = estimateMathScore(acc);
+            const result = { id:Date.now(), date:new Date().toLocaleDateString('uz-UZ'), label:sessionLabel, type:sessionKind, correct, incorrect, unanswered, total, acc, estScore:sessionKind === 'mock' ? estScore : null, topicBreakdown, questions:questionReview };
+            currentResult = result;
+            if (sessionKind === 'mock') {
+                state.history.unshift(result);
+                state.history = state.history.slice(0, 30);
+            }
+            state.profile.streak = Math.max(1, state.profile.streak + 1);
+            reviewMode = true;
+            saveState();
+            navigateTo('results');
+            showToast(sessionKind === 'mock' ? `Mock test yakunlandi: ${correct}/${total} — taxminiy Math score ${estScore}` : `Mashq yakunlandi: ${correct}/${total} to‘g‘ri`, 'success');
+        }
+
+        function exitTestToHome() {
+            clearInterval(timerId);
+            navigateTo('home');
+        }
+
+        // --- BANK, MISTAKES, SAVED, RESULTS, RANKING, PROFILE ---
+        // SAT Math skill taxonomy. Existing questions are assigned to the closest
+        // skill based on their actual content; new imported questions should include `topic`.
+        const QUESTION_TOPIC_BY_ID = {
+            q1:'Linear functions', q6:'Linear equations in one variable', q14:'Linear equations in one variable',
+            q15:'Linear functions', q19:'Linear inequalities', q23:'Systems of linear equations',
+            q24:'Linear functions', q27:'Systems of linear equations', q35:'Systems of linear equations',
+            q38:'Linear equations in one variable', q40:'Equivalent expressions', q47:'Linear functions',
+            q48:'Linear functions', q54:'Systems of linear equations', q55:'Linear inequalities',
+            q62:'Systems of linear equations', q63:'Linear equations in one variable', q66:'Linear functions',
+            q69:'Linear functions', q72:'Linear functions',
+            q2:'Quadratic equations', q5:'Functions', q7:'Quadratic functions', q8:'Quadratic equations',
+            q9:'Exponential functions', q10:'Nonlinear systems', q12:'Nonlinear equations and systems',
+            q16:'Exponential functions', q18:'Exponential functions', q20:'Functions', q22:'Functions',
+            q25:'Polynomial equations', q29:'Exponential functions', q30:'Radicals and rational exponents',
+            q31:'Quadratic equations', q34:'Functions', q43:'Functions', q46:'Functions',
+            q49:'Quadratic equations', q50:'Functions', q51:'Exponents and radicals', q56:'Functions',
+            q58:'Equivalent expressions', q59:'Radicals and rational exponents', q65:'Function transformations',
+            q73:'Equivalent expressions', q74:'Radicals and rational exponents',
+            q3:'Right triangles and trigonometry', q11:'Triangles', q13:'Lines and angles', q26:'Circles',
+            q28:'Area and volume', q39:'Lines and angles', q41:'Area and volume', q42:'Triangles',
+            q44:'Right triangles and trigonometry', q60:'Circles', q67:'Triangles',
+            q68:'Similarity and scale', q76:'Right triangles and trigonometry',
+            q4:'Data interpretation', q17:'Scatterplots and lines of best fit', q21:'Statistics and sampling',
+            q32:'Ratios, rates and percentages', q33:'Rates and proportional relationships', q36:'Ratios, rates and percentages',
+            q37:'Rates and proportional relationships', q45:'Scatterplots and lines of best fit', q52:'Statistics and sampling',
+            q53:'Ratios, rates and percentages', q57:'Units and conversions', q64:'Data interpretation',
+            q71:'Statistics and sampling', q75:'Ratios, rates and percentages'
+        };
+
+        const SAT_SKILL_GROUPS = [
+            { domain:'Algebra', color:'sky', skills:['Linear equations in one variable','Linear equations in two variables','Systems of linear equations','Linear functions','Linear inequalities','Equivalent expressions'] },
+            { domain:'Advanced Math', color:'violet', skills:['Equivalent expressions','Quadratic equations','Quadratic functions','Polynomial equations','Nonlinear equations and systems','Nonlinear systems','Functions','Function transformations','Exponential functions','Exponents and radicals','Radicals and rational exponents'] },
+            { domain:'Problem-Solving & Data', color:'emerald', skills:['Ratios, rates and percentages','Rates and proportional relationships','Units and conversions','Statistics and sampling','Data interpretation','Scatterplots and lines of best fit'] },
+            { domain:'Geometry & Trigonometry', color:'amber', skills:['Lines and angles','Triangles','Similarity and scale','Right triangles and trigonometry','Circles','Area and volume'] }
+        ];
+
+        function getQuestionTopic(q) {
+            return q.topic || QUESTION_TOPIC_BY_ID[q.id] || 'Other skills';
+        }
+
+        function jsQuote(value) {
+            return "'" + String(value).replace(/'/g, "\'") + "'";
+        }
+
+        function startTopicPractice(domain, topic, count = 10, difficulty = 'All') {
+            const list = SAT_QUESTIONS.filter(q => q.domain === domain && getQuestionTopic(q) === topic && (difficulty === 'All' || q.difficulty === difficulty));
+            if (!list.length) { showToast('Bu mavzuda tanlangan darajaga mos savollar hozircha yo‘q.', 'error'); return; }
+            const selected = [...list].sort(() => Math.random() - 0.5).slice(0, Math.min(count, list.length));
+            startPracticeSession({ customList: selected, label: `Practice: ${topic}`, timeSec: null });
+        }
+
+        // --- Mavzu bo'yicha mashq oynasi ---
+        let topicPick = { domain: '', topic: '', count: 10, diff: 'All' };
+        function topicPool(diff) {
+            return SAT_QUESTIONS.filter(q => q.domain === topicPick.domain && getQuestionTopic(q) === topicPick.topic && (diff === 'All' || q.difficulty === diff));
+        }
+        function openTopicPractice(domain, topic) {
+            const bankDiff = document.getElementById('bank-diff-filter')?.value || 'All';
+            topicPick = { domain, topic, count: 10, diff: bankDiff };
+            document.getElementById('topic-modal-title').textContent = topic;
+            document.getElementById('topic-modal-domain').textContent = domain;
+            updateTopicModal();
+            document.getElementById('topic-modal').classList.remove('hidden');
+        }
+        function closeTopicModal() { document.getElementById('topic-modal').classList.add('hidden'); }
+        function setTopicCount(n) { topicPick.count = n; updateTopicModal(); }
+        function setTopicDiff(d) { topicPick.diff = d; updateTopicModal(); }
+        function updateTopicModal() {
+            const base = 'min-h-[44px] px-4 rounded-xl border text-sm font-bold transition ';
+            const chipOn = 'bg-lilac-500 border-lilac-500 text-white';
+            const chipOff = 'bg-navy-900 border-navy-700 text-slate-200 hover:bg-navy-800';
+            const counts = { All: topicPool('All').length, Easy: topicPool('Easy').length, Medium: topicPool('Medium').length, Hard: topicPool('Hard').length };
+            if (topicPick.diff !== 'All' && !counts[topicPick.diff]) topicPick.diff = 'All';
+            document.getElementById('topic-count-chips').innerHTML = [[10, '10'], [20, '20'], [999, 'Hammasi']].map(([n, l]) =>
+                `<button onclick="setTopicCount(${n})" class="${base}${topicPick.count === n ? chipOn : chipOff}">${l}</button>`).join('');
+            document.getElementById('topic-diff-chips').innerHTML = [['All', 'Hammasi'], ['Easy', 'Easy'], ['Medium', 'Medium'], ['Hard', 'Hard']].map(([d, l]) => {
+                const off = d !== 'All' && !counts[d];
+                return `<button ${off ? 'disabled' : ''} onclick="setTopicDiff('${d}')" class="${base}${topicPick.diff === d ? chipOn : chipOff}${off ? ' opacity-40 cursor-not-allowed' : ''}">${l} <span class="text-[11px] opacity-70">${counts[d]}</span></button>`;
+            }).join('');
+            const avail = counts[topicPick.diff];
+            const will = Math.min(topicPick.count, avail);
+            document.getElementById('topic-modal-info').textContent = avail ? `${will} ta savol tanlanadi (mavjud: ${avail})` : 'Bu tanlov bo‘yicha savol yo‘q.';
+            document.getElementById('topic-start-btn').disabled = !avail;
+        }
+        function startTopicFromModal() {
+            const { domain, topic, count, diff } = topicPick;
+            closeTopicModal();
+            startTopicPractice(domain, topic, count, diff);
+        }
+
+        function renderBankPage() {
+            const searchEl = document.getElementById('bank-search');
+            const domainEl = document.getElementById('bank-domain-filter');
+            const diffEl = document.getElementById('bank-diff-filter');
+            const kw = (searchEl?.value || '').toLowerCase().trim();
+            const dom = domainEl?.value || 'All';
+            const diff = diffEl?.value || 'All';
+            const box = document.getElementById('bank-cards-list');
+            if (!box) return;
+
+            const filtered = SAT_QUESTIONS.filter(q => {
+                const topic = getQuestionTopic(q);
+                const okD = dom === 'All' || q.domain === dom;
+                const okF = diff === 'All' || q.difficulty === diff;
+                const haystack = `${q.question || ''} ${q.passage || ''} ${q.domain || ''} ${topic}`.toLowerCase();
+                return okD && okF && (!kw || haystack.includes(kw));
+            });
+            const groups = SAT_SKILL_GROUPS.filter(g => dom === 'All' || g.domain === dom).map(g => ({
+                ...g,
+                topics: g.skills.map(topic => ({ topic, questions: filtered.filter(q => q.domain === g.domain && getQuestionTopic(q) === topic) })).filter(x => x.questions.length)
+            })).filter(g => g.topics.length);
+
+            const solved = state.solvedIds || [];
+            const totalSolved = filtered.filter(q => solved.includes(q.id)).length;
+            document.getElementById('bank-total-label').textContent = SAT_QUESTIONS.length;
+            const bar = c => c === 'sky' ? 'bg-sky-400' : c === 'violet' ? 'bg-violet-400' : c === 'emerald' ? 'bg-emerald-400' : 'bg-amber-400';
+            box.innerHTML = `
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
+                    <div class="bg-navy-850 border border-navy-800 rounded-xl p-3"><div class="text-[10px] uppercase tracking-wider text-slate-500">Savollar</div><div class="text-xl font-extrabold text-white">${filtered.length}</div></div>
+                    <div class="bg-navy-850 border border-navy-800 rounded-xl p-3"><div class="text-[10px] uppercase tracking-wider text-slate-500">Yechilgan</div><div class="text-xl font-extrabold text-emerald-400">${totalSolved}</div></div>
+                    <div class="bg-navy-850 border border-navy-800 rounded-xl p-3"><div class="text-[10px] uppercase tracking-wider text-slate-500">Mavzular</div><div class="text-xl font-extrabold text-white">${groups.reduce((n, g) => n + g.topics.length, 0)}</div></div>
+                    <div class="bg-navy-850 border border-navy-800 rounded-xl p-3"><div class="text-[10px] uppercase tracking-wider text-slate-500">Saqlangan</div><div class="text-xl font-extrabold text-gold-400">${(state.savedIds || []).length}</div></div>
+                </div>
+                ${groups.length ? groups.map((g, gi) => {
+                    const domainQuestions = filtered.filter(q => q.domain === g.domain);
+                    const domainSolved = domainQuestions.filter(q => solved.includes(q.id)).length;
+                    const isOpen = gi === 0 || dom !== 'All' || kw !== '';
+                    return `<details ${isOpen ? 'open' : ''} class="group bg-navy-850 border border-navy-800 rounded-2xl overflow-hidden mb-3">
+                        <summary class="list-none cursor-pointer min-h-[64px] flex items-center justify-between gap-3 p-4">
+                            <div class="flex items-center gap-3 min-w-0"><span class="w-2.5 h-9 shrink-0 rounded-full ${bar(g.color)}"></span><div class="min-w-0"><h2 class="font-extrabold text-white">${escapeHTML(g.domain)}</h2><p class="text-xs text-slate-400">${g.topics.length} ta mavzu · ${domainQuestions.length} ta savol · ${domainSolved} ta yechilgan</p></div></div>
+                            <i class="fa-solid fa-chevron-down text-slate-400 text-xs transition-transform group-open:rotate-180"></i>
+                        </summary>
+                        <div class="border-t border-navy-800 p-3 sm:p-4 space-y-3">
+                            <button onclick="startPracticeSession({count:15,domain:${jsQuote(g.domain)},label:${jsQuote(g.domain + ' practice')}})" class="w-full sm:w-auto min-h-[44px] text-xs font-bold border border-navy-700 text-slate-200 hover:bg-navy-800 px-4 rounded-xl">Bo‘limdan aralash mashq (15 ta)</button>
+                            <div class="grid grid-cols-1 lg:grid-cols-2 gap-2.5">${g.topics.map((t, ti) => {
+                                const done = t.questions.filter(q => solved.includes(q.id)).length;
+                                const easy = t.questions.filter(q => q.difficulty === 'Easy').length, med = t.questions.filter(q => q.difficulty === 'Medium').length, hard = t.questions.filter(q => q.difficulty === 'Hard').length;
+                                const pct = t.questions.length ? Math.round(done / t.questions.length * 100) : 0;
+                                return `<div class="bg-navy-900 border border-navy-800 rounded-xl p-3 flex items-center gap-3">
+                                    <div class="min-w-0 flex-1">
+                                        <div class="text-sm font-semibold text-white leading-snug">${escapeHTML(t.topic)}</div>
+                                        <div class="text-[11px] text-slate-500 mt-0.5">${t.questions.length} savol · ${done} yechilgan</div>
+                                        <div class="flex flex-wrap gap-x-2.5 text-[11px] font-semibold mt-1"><span class="text-emerald-300">Easy ${easy}</span><span class="text-amber-300">Medium ${med}</span><span class="text-rose-300">Hard ${hard}</span></div>
+                                        <div class="h-1 bg-navy-950 rounded-full overflow-hidden mt-2"><div class="h-full bg-sky-400 rounded-full" style="width:${pct}%"></div></div>
+                                    </div>
+                                    <button onclick="openTopicPractice(${jsQuote(g.domain)},${jsQuote(t.topic)})" class="shrink-0 min-h-[48px] px-5 bg-lilac-500 hover:bg-lilac-600 text-white font-bold text-sm rounded-xl transition cursor-pointer">Mashq</button>
+                                </div>`;
+                            }).join('')}</div>
+                        </div></details>`;
+                }).join('') : `<div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 text-sm text-slate-400">Bu qidiruv yoki filtr bo‘yicha savollar topilmadi.</div>`}
+                <p class="text-[11px] text-slate-500 px-1">Mavzu tasnifi savol mazmuniga qarab berilgan. Yangi savollar qo‘shilganda ularning mavzusi ham alohida belgilanadi.</p>`;
+        }
+
+        function toggleSaveById(id) {
+            const idx = state.savedIds.indexOf(id);
+            if (idx >= 0) state.savedIds.splice(idx, 1);
+            else state.savedIds.push(id);
+            saveState();
+            renderBankPage();
+            renderSavedPage();
+        }
+
+        function renderMistakesPage() {
+            const box = document.getElementById('mistakes-list');
+            const items = SAT_QUESTIONS.filter(q => state.mistakeIds.includes(q.id));
+            if (items.length === 0) {
+                box.innerHTML = `<div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 text-sm text-slate-400">Hozircha xato savollar yo'q.</div>`;
+                return;
+            }
+            box.innerHTML = items.map(q => `
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl p-4 flex items-center justify-between gap-4">
+                    <div>
+                        <span class="text-xs text-rose-400 font-bold">${q.domain}</span>
+                        <p class="text-sm font-semibold text-white mt-0.5">${escapeHTML(q.question)}</p>
+                    </div>
+                    <button onclick="startPracticeSession({ customList: [SAT_QUESTIONS.find(x=>x.id==='${q.id}')], label: 'Xatoni qayta yechish' })" class="bg-lilac-500 text-white text-xs font-bold px-3.5 py-2 rounded-xl shrink-0 cursor-pointer">Mashq</button>
+                </div>
+            `).join('');
+            renderMath(box);
+        }
+
+        function practiceMistakes() {
+            const items = SAT_QUESTIONS.filter(q => state.mistakeIds.includes(q.id));
+            if (items.length === 0) return showToast("Mashq qilish uchun xato savol yo'q.", 'info');
+            startPracticeSession({ customList: items, label: 'Xatolar ustida mashq' });
+        }
+
+        function renderSavedPage() {
+            const box = document.getElementById('saved-list');
+            const items = SAT_QUESTIONS.filter(q => state.savedIds.includes(q.id));
+            if (items.length === 0) {
+                box.innerHTML = `<div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 text-sm text-slate-400">Saqlangan savollar hali yo'q.</div>`;
+                return;
+            }
+            box.innerHTML = items.map(q => `
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl p-4 flex items-center justify-between gap-4">
+                    <div>
+                        <span class="text-xs text-gold-400 font-bold">${q.domain}</span>
+                        <p class="text-sm font-semibold text-white mt-0.5">${escapeHTML(q.question)}</p>
+                    </div>
+                    <button onclick="startPracticeSession({ customList: [SAT_QUESTIONS.find(x=>x.id==='${q.id}')], label: 'Saqlangan savol' })" class="bg-lilac-500 text-white text-xs font-bold px-3.5 py-2 rounded-xl shrink-0 cursor-pointer">Yechish</button>
+                </div>
+            `).join('');
+            renderMath(box);
+        }
+
+        function renderResultsPage() {
+            const latestBox = document.getElementById('latest-result-panel');
+            const latest = currentResult || state.history[0];
+            if (!latest) {
+                latestBox.innerHTML = `<div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 text-sm text-slate-400">Hali test natijasi yo'q. Birinchi SAT Math testingizni boshlang.</div>`;
+            } else if (latest.type === 'practice') {
+                const mistakes = latest.questions.filter(q => !q.isCorrect);
+                latestBox.innerHTML = `<div class="bg-gradient-to-br from-navy-850 to-navy-900 border border-lilac-500/40 rounded-2xl p-5 sm:p-7 space-y-5"><div><span class="text-[10px] uppercase tracking-widest text-lilac-300 font-bold">QUESTION BANK</span><h2 class="text-xl font-extrabold text-white mt-1">Mashq natijasi</h2><p class="text-xs text-slate-400 mt-1">${escapeHTML(latest.label)} · ${latest.total} ta savol</p></div><div class="grid grid-cols-2 lg:grid-cols-4 gap-3"><div class="rounded-xl bg-navy-950 p-4"><div class="text-3xl font-extrabold text-emerald-400">${latest.correct}</div><div class="text-[11px] text-slate-400 mt-1">To‘g‘ri</div></div><div class="rounded-xl bg-navy-950 p-4"><div class="text-3xl font-extrabold text-rose-300">${latest.incorrect}</div><div class="text-[11px] text-slate-400 mt-1">Xato</div></div><div class="rounded-xl bg-navy-950 p-4"><div class="text-3xl font-extrabold text-amber-300">${latest.unanswered}</div><div class="text-[11px] text-slate-400 mt-1">Javobsiz</div></div><div class="rounded-xl bg-navy-950 p-4"><div class="text-3xl font-extrabold text-white">${latest.acc}%</div><div class="text-[11px] text-slate-400 mt-1">Aniqlik</div></div></div><div><h3 class="text-sm font-bold text-white mb-3">Xatolar tahlili (${mistakes.length} ta)</h3><div class="space-y-2">${mistakes.length ? mistakes.map((q,i)=>`<details class="bg-navy-900 border border-navy-800 rounded-xl p-4"><summary class="cursor-pointer text-sm text-white">${i+1}. ${escapeHTML(q.question)}</summary><div class="mt-3 text-xs text-slate-300 space-y-2"><p>To‘g‘ri javob: <b class="text-emerald-300">${['A','B','C','D'][q.correctIndex]}) ${escapeHTML(q.options[q.correctIndex])}</b></p><p class="whitespace-pre-line">${escapeHTML(q.explanation)}</p></div></details>`).join('') : '<p class="text-sm text-emerald-300">Barcha savollar to‘g‘ri ishlangan!</p>'}</div></div><button onclick="navigateTo('bank')" class="bg-lilac-500 hover:bg-lilac-600 text-white text-xs font-bold px-4 py-2.5 rounded-xl">Question Bank'ga qaytish</button></div>`;
+            } else {
+                const hasQuestionReview = Array.isArray(latest.questions);
+                const mistakes = hasQuestionReview ? latest.questions.filter(q => !q.isCorrect) : []; 
+                const topicRows = Object.entries(latest.topicBreakdown || {}).map(([name,d]) => {
+                    const pct = d.total ? Math.round(d.correct/d.total*100) : 0;
+                    return `<div class="flex items-center justify-between gap-3 text-xs"><span class="text-slate-300">${escapeHTML(name)}</span><b class="text-white">${d.correct}/${d.total} · ${pct}%</b></div>`;
+                }).join('');
+                const reviewRows = !hasQuestionReview ? `<div class="text-xs text-slate-400 bg-navy-900 rounded-xl p-4">Bu test eski versiyada topshirilgan. Unda savolma-savol tahlil saqlanmagan.</div>` : (mistakes.length ? mistakes.map((q, i) => {
+                    const letters=['A','B','C','D'];
+                    const picked = q.selectedAnswer === null || q.selectedAnswer === undefined ? '<span class="text-amber-300">Javob berilmagan</span>' : `<span class="text-rose-300">${letters[q.selectedAnswer]}) ${escapeHTML(q.options[q.selectedAnswer])}</span>`;
+                    return `<details class="bg-navy-900 border border-navy-800 rounded-xl p-4"><summary class="cursor-pointer flex flex-wrap items-center justify-between gap-2"><span class="text-sm font-semibold text-white">${i+1}. ${escapeHTML(q.question)}</span><span class="text-[10px] font-bold text-rose-300">${q.selectedAnswer == null ? 'JAVOBSIZ' : 'XATO'}</span></summary><div class="mt-3 space-y-2 text-xs"><div><span class="text-slate-500">Mavzu:</span> <span class="text-slate-300">${escapeHTML(q.domain)}</span></div><div><span class="text-slate-500">Sizning javobingiz:</span> ${picked}</div><div><span class="text-slate-500">To'g'ri javob:</span> <span class="text-emerald-300">${letters[q.correctIndex]}) ${escapeHTML(q.options[q.correctIndex])}</span></div><div class="rounded-lg bg-navy-950 p-3 text-slate-300 leading-relaxed"><b class="text-gold-400">Tushuntirish:</b><div class="mt-1">${escapeHTML(q.explanation)}</div></div></div></details>`;
+                }).join('') : `<div class="text-sm text-emerald-300 bg-emerald-500/10 border border-emerald-500/20 rounded-xl p-4">Ajoyib! Bu testda barcha savollarga to'g'ri javob berdingiz.</div>`);
+                latestBox.innerHTML = `
+                    <div class="bg-gradient-to-br from-navy-850 to-navy-900 border border-lilac-500/40 rounded-2xl p-5 sm:p-7 space-y-5">
+                        <div class="flex flex-wrap justify-between items-start gap-3"><div><span class="text-[10px] uppercase tracking-widest text-lilac-300 font-bold">${escapeHTML(latest.label || 'SAT Math')}</span><h2 class="text-xl font-extrabold text-white mt-1">Test natijasi</h2><p class="text-xs text-slate-400 mt-1">${escapeHTML(latest.date || '')} · ${latest.total} ta savol</p></div><span class="text-[10px] text-amber-200 bg-amber-500/10 border border-amber-500/20 rounded-full px-3 py-1">Taxminiy SAT Math score</span></div>
+                        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+                            <div class="rounded-xl bg-navy-950 p-4"><div class="text-3xl font-extrabold text-gold-400">${latest.estScore}</div><div class="text-[11px] text-slate-400 mt-1">Math score / 800</div></div>
+                            <div class="rounded-xl bg-navy-950 p-4"><div class="text-3xl font-extrabold text-white">${latest.acc}%</div><div class="text-[11px] text-slate-400 mt-1">Aniqlik</div></div>
+                            <div class="rounded-xl bg-navy-950 p-4"><div class="text-3xl font-extrabold text-emerald-400">${latest.correct}</div><div class="text-[11px] text-slate-400 mt-1">To'g'ri</div></div>
+                            <div class="rounded-xl bg-navy-950 p-4"><div class="text-3xl font-extrabold text-rose-300">${latest.incorrect ?? Math.max(0,latest.total-latest.correct-(latest.unanswered||0))}</div><div class="text-[11px] text-slate-400 mt-1">Noto'g'ri</div></div>
+                        </div>
+                        <p class="text-[11px] text-slate-500">Eslatma: bu SATMathly ichidagi taxminiy ko'rsatkich. Rasmiy SAT Math bali testning adaptiv qiyinligi va College Board konversiyasiga bog'liq.</p><div class="grid grid-cols-1 md:grid-cols-2 gap-4"><div class="bg-navy-950/70 rounded-xl p-4"><h3 class="text-sm font-bold text-white mb-3">Mavzu kesimida</h3><div class="space-y-3">${topicRows || '<p class="text-xs text-slate-500">Mavzu statistikasi mavjud emas.</p>'}</div></div><div class="bg-navy-950/70 rounded-xl p-4"><h3 class="text-sm font-bold text-white mb-3">Umumiy statistika</h3><div class="space-y-3 text-xs"><div class="flex justify-between"><span class="text-slate-400">To'g'ri javoblar</span><b class="text-emerald-300">${latest.correct}</b></div><div class="flex justify-between"><span class="text-slate-400">Noto'g'ri javoblar</span><b class="text-rose-300">${latest.incorrect ?? 0}</b></div><div class="flex justify-between"><span class="text-slate-400">Javobsiz</span><b class="text-amber-300">${latest.unanswered ?? 0}</b></div><div class="flex justify-between border-t border-navy-800 pt-3"><span class="text-slate-400">Jami</span><b class="text-white">${latest.total}</b></div></div></div></div>
+                        <div><h3 class="text-sm font-bold text-white mb-3">Xatolar tahlili <span class="text-xs text-slate-500 font-normal">(${mistakes.length} ta)</span></h3><div class="space-y-2">${reviewRows}</div></div>
+                    </div>`;
+            }
+
+            const topicBox = document.getElementById('results-topic-analysis');
+            const domains = Object.entries(state.domainStats || {});
+            topicBox.innerHTML = domains.map(([name,d]) => {
+                const pct = d.total ? Math.round(d.correct/d.total*100) : 0;
+                return `<div><div class="flex justify-between gap-3 mb-1.5 text-xs"><span class="text-slate-300">${escapeHTML(name)}</span><span class="text-white font-bold">${d.correct}/${d.total} · ${pct}%</span></div><div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div></div>`;
+            }).join('');
+
+            const chart = document.getElementById('results-progress-chart');
+            const history = [...(state.history || [])].filter(h => h.type !== 'practice').slice(0,8).reverse();
+            chart.innerHTML = history.length ? history.map((h,i) => `<div class="flex items-center gap-3"><span class="w-20 shrink-0 text-[10px] text-slate-500">${escapeHTML(h.date || `Test ${i+1}`)}</span><div class="flex-1 progress-track"><div class="progress-fill" style="width:${Math.max(0,Math.min(100,((h.estScore||200)-200)/6))}%"></div></div><b class="w-12 text-right text-xs text-gold-400">${h.estScore||'—'}</b></div>`).join('') : `<p class="text-xs text-slate-500">Rivojlanish grafigi testlar topshirilgach ko'rsatiladi.</p>`;
+
+            const box = document.getElementById('results-history-list');
+            if (!state.history.length) {
+                box.innerHTML = `<div class="bg-navy-850 border border-navy-800 rounded-2xl p-6 text-sm text-slate-400">Hali natijalar qayd etilmagan.</div>`;
+                return;
+            }
+            box.innerHTML = state.history.filter(h => h.type !== 'practice').map((h, i) => `
+                <div class="bg-navy-850 border border-navy-800 rounded-2xl p-4 flex items-center justify-between gap-3">
+                    <div class="min-w-0"><div class="text-sm font-bold text-white">${escapeHTML(h.label || 'SAT Math')}</div><div class="text-xs text-slate-400 mt-1">${escapeHTML(h.date || '')} · ${h.correct}/${h.total} to'g'ri · ${h.acc}% accuracy · ${h.unanswered ?? 0} javobsiz</div></div>
+                    <div class="text-right shrink-0"><div class="text-lg font-extrabold text-gold-400">${h.estScore}</div><div class="text-[10px] text-slate-500">/ 800</div></div>
+                </div>`).join('');
+            renderMath(latestBox);
+        }
+
+        function renderRankingPage() {
+            const box = document.getElementById('ranking-table');
+            let totalC = 0, totalQ = 0;
+            Object.values(state.domainStats).forEach(d => { totalC += d.correct; totalQ += d.total; });
+            const acc = totalQ > 0 ? Math.round((totalC / totalQ) * 100) : 0;
+            const myScore = state.history.length ? state.history[0].estScore : (totalQ > 0 ? estimateMathScore(acc) : 200);
+
+            const rows = [
+                { name: state.profile.name, solved: state.solvedIds.length, score: myScore, me: true },
+                { name: 'Jasurbek', solved: 24, score: 750 },
+                { name: 'Madina', solved: 19, score: 730 },
+                { name: 'Sardor', solved: 15, score: 700 }
+            ].sort((a, b) => b.score - a.score);
+
+            box.innerHTML = rows.map((r, idx) => `
+                <div class="p-4 flex items-center justify-between ${r.me ? 'bg-lilac-500/15' : ''}">
+                    <div class="flex items-center space-x-3">
+                        <span class="w-7 h-7 rounded-lg bg-navy-900 flex items-center justify-center text-xs font-bold text-gold-400">#${idx + 1}</span>
+                        <div>
+                            <div class="text-sm font-bold text-white">${escapeHTML(r.name)} ${r.me ? '<span class="text-[10px] bg-lilac-500 text-white px-2 py-0.5 rounded-full ml-1">Siz</span>' : ''}</div>
+                            <div class="text-xs text-slate-400">${r.solved} ta savol yechilgan</div>
+                        </div>
+                    </div>
+                    <div class="text-base font-extrabold text-emerald-400">${r.score}</div>
+                </div>
+            `).join('');
+        }
+
+        function fillProfileForm() {
+            document.getElementById('prof-name').value = state.profile.name;
+            document.getElementById('prof-target').value = state.profile.target;
+            document.getElementById('prof-goal').value = state.profile.dailyGoal;
+        }
+
+        function saveProfileSettings() {
+            state.profile.name = (document.getElementById('prof-name').value || tgFirstName() || "Do'stim").trim();
+            state.profile.target = Math.min(800, Math.max(200, parseInt(document.getElementById('prof-target').value, 10) || 780));
+            state.profile.dailyGoal = Math.min(50, Math.max(1, parseInt(document.getElementById('prof-goal').value, 10) || 10));
+            saveState();
+            showToast("Profil sozlamalari saqlandi!", 'success');
+        }
+
+        // --- DESMOS CALCULATOR ---
+        function toggleDesmos() {
+            const win = document.getElementById('desmos-window');
+            const open = win.classList.contains('hidden');
+            if (open) {
+                win.classList.remove('hidden');
+                if (!desmosCalc && typeof Desmos !== 'undefined') {
+                    desmosCalc = Desmos.GraphingCalculator(document.getElementById('desmos-container'), {
+                        keypad: true, expressions: true, settingsMenu: true, zoomButtons: true,
+                        expressionsTopbar: true, degreeMode: true, images: false,
+                        projectorMode: false, fontSize: 14
+                    });
+                    requestAnimationFrame(() => desmosCalc && desmosCalc.resize());
+                } else if (desmosCalc) {
+                    requestAnimationFrame(() => desmosCalc && desmosCalc.resize());
+                } else {
+                    showToast("Desmos yuklanmadi. Internet aloqasini tekshiring.", 'error');
+                }
+            } else {
+                win.classList.add('hidden');
+            }
+        }
+
+        function toggleDesmosSize() {
+            const win = document.getElementById('desmos-window');
+            desmosBig = !desmosBig;
+            win.style.width = desmosBig ? '880px' : '580px';
+            win.style.height = desmosBig ? '600px' : '460px';
+            if (desmosCalc) requestAnimationFrame(() => desmosCalc && desmosCalc.resize());
+        }
+
+        function resetDesmosCalculator() {
+            if (desmosCalc) {
+                desmosCalc.setBlank();
+                showToast("Desmos tozalandi.", 'info');
+            }
+        }
+
+        function initDraggableDesmos() {
+            const win = document.getElementById('desmos-window');
+            const header = document.getElementById('desmos-header');
+            if (!win || !header) return;
+            let drag = false, dx = 0, dy = 0;
+            header.addEventListener('pointerdown', e => {
+                if (e.target.closest('button') || e.pointerType === 'touch') return;
+                drag = true;
+                const r = win.getBoundingClientRect();
+                dx = e.clientX - r.left;
+                dy = e.clientY - r.top;
+                header.setPointerCapture?.(e.pointerId);
+                document.body.style.userSelect = 'none';
+            });
+            header.addEventListener('pointermove', e => {
+                if (!drag) return;
+                const left = Math.max(0, Math.min(e.clientX - dx, window.innerWidth - win.offsetWidth));
+                const top = Math.max(0, Math.min(e.clientY - dy, window.innerHeight - win.offsetHeight));
+                win.style.left = `${left}px`;
+                win.style.top = `${top}px`;
+                win.style.right = 'auto';
+            });
+            const stopDrag = () => { drag = false; document.body.style.userSelect = ''; };
+            header.addEventListener('pointerup', stopDrag);
+            header.addEventListener('pointercancel', stopDrag);
+        }
+
+        // --- MODALS & TOAST ---
+        function toggleModal(id) {
+            document.getElementById(id).classList.toggle('hidden');
+        }
+
+        let confirmCb = null;
+        function openConfirmModal(title, msg, cb) {
+            document.getElementById('confirm-title').textContent = title;
+            document.getElementById('confirm-message').textContent = msg;
+            confirmCb = cb;
+            document.getElementById('confirm-modal').classList.remove('hidden');
+        }
+
+        function closeConfirmModal() {
+            document.getElementById('confirm-modal').classList.add('hidden');
+            confirmCb = null;
+        }
+
+        document.getElementById('confirm-ok-btn').addEventListener('click', () => {
+            if (confirmCb) confirmCb();
+            closeConfirmModal();
+        });
+
+        function showToast(msg, type = 'success') {
+            const box = document.getElementById('toast-container');
+            const t = document.createElement('div');
+            const color = type === 'success' ? 'border-emerald-400' : type === 'error' ? 'border-rose-500' : 'border-lilac-500';
+            t.className = `pointer-events-auto bg-navy-950 border border-navy-700 border-l-4 ${color} text-white px-4 py-3 rounded-xl shadow-xl text-xs font-semibold`;
+            t.textContent = msg;
+            box.appendChild(t);
+            setTimeout(() => { t.style.opacity = '0'; setTimeout(() => t.remove(), 250); }, 3000);
+        }
+
+        function escapeHTML(str) {
+            if (!str) return '';
+            return String(str).replace(/[&<>'"]/g, c => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'
+            }[c]));
+        }
+    </script>
+</body>
+</html>
