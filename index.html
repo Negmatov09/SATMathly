@@ -213,7 +213,7 @@
             <section id="page-home" class="page-view space-y-6">
                 <div>
                     <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-                        Xayrli tong, <span id="dashboard-user-name">Do'stim</span>!
+                        Xayrli tun, <span id="dashboard-user-name">Do'stim</span>!
                     </h1>
                     <p class="text-sm text-slate-400 mt-1">
                         Bugun <span id="dashboard-target-score">780</span> ballga yana bir qadam yaqinlang.
@@ -1400,20 +1400,11 @@
         // Telegram CloudStorage: value limit ~4096 belgi, shuning uchun bo'laklarga bo'lib saqlaymiz
         const CLOUD_CHUNK = 3500;
         let cloudTimer = null;
-        // Bulutga faqat yengil nusxa yuboramiz: mock natijalardagi savol matnlari juda katta (limitdan oshib ketadi)
-        function compactForCloud(json) {
-            try {
-                const s = JSON.parse(json);
-                if (Array.isArray(s.history)) s.history = s.history.map(h => { const { questions, ...rest } = h; return rest; });
-                return JSON.stringify(s);
-            } catch (e) { return json; }
-        }
         function cloudSave(json) {
             if (!TG || !TG.CloudStorage) return;
             clearTimeout(cloudTimer);
             cloudTimer = setTimeout(() => {
                 try {
-                    json = compactForCloud(json);
                     const parts = [];
                     for (let i = 0; i < json.length; i += CLOUD_CHUNK) parts.push(json.slice(i, i + CLOUD_CHUNK));
                     if (parts.length > 20) return; // juda katta bo'lsa, faqat localStorage
@@ -1442,48 +1433,25 @@
             state = { ...state, ...parsed, profile: { ...state.profile, ...(parsed.profile || {}) } };
         }
 
-        function applyTgName() {
-            const n = tgFirstName();
-            if (n && (!state.profile.name || state.profile.name === "Do'stim")) state.profile.name = n;
-        }
-
         function loadState() {
             let hadLocal = false;
             try {
                 const raw = localStorage.getItem(STORE_KEY);
                 if (raw) { applyState(JSON.parse(raw)); hadLocal = true; }
             } catch (e) {}
-            // Ism hali o'zgartirilmagan bo'lsa, Telegram'dan olamiz
-            applyTgName();
+            // Birinchi kirishda ismni Telegram'dan olamiz
+            if (!hadLocal && tgFirstName()) state.profile.name = tgFirstName();
             // Agar qurilmada ma'lumot bo'lmasa, Telegram bulutidan tiklaymiz
             if (!hadLocal) {
                 cloudLoad(json => {
                     if (!json) return;
                     try {
                         applyState(JSON.parse(json));
-                        applyTgName();
-                        try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+                        try { localStorage.setItem(STORE_KEY, json); } catch (e) {}
                         updateUI();
                     } catch (e) {}
                 });
             }
-        }
-
-        function dayKey(d) {
-            return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-        }
-        function bumpStreak() {
-            const p = state.profile, now = new Date(), y = new Date();
-            y.setDate(y.getDate() - 1);
-            if (p.lastActive === dayKey(now)) return;           // bugun allaqachon hisoblangan
-            p.streak = (p.lastActive === dayKey(y)) ? (p.streak || 0) + 1 : 1;
-            p.lastActive = dayKey(now);
-        }
-        function streakShown() {
-            const p = state.profile;
-            if (!p.lastActive) return p.streak || 0;            // eski saqlangan ma'lumot
-            const y = new Date(); y.setDate(y.getDate() - 1);
-            return (p.lastActive === dayKey(new Date()) || p.lastActive === dayKey(y)) ? (p.streak || 0) : 0;
         }
 
         function saveState() {
@@ -1564,7 +1532,7 @@
             document.getElementById('dashboard-target-score').textContent = state.profile.target;
             document.getElementById('daily-goal-count').textContent = state.profile.dailyGoal;
             document.getElementById('home-session-q-count').textContent = state.profile.dailyGoal;
-            document.getElementById('streak-count').textContent = `${streakShown()} kun`;
+            document.getElementById('streak-count').textContent = `${state.profile.streak} kun`;
             document.getElementById('sidebar-q-count').textContent = SAT_QUESTIONS.length;
             document.getElementById('bank-total-label').textContent = SAT_QUESTIONS.length;
 
@@ -1617,7 +1585,6 @@
             reviewMode = false;
             timerSec = timeSec || sessionQs.length * 90;
 
-            setClosingGuard(true);
             navigateTo('test');
             startTimer();
             renderQuestion();
@@ -1816,7 +1783,6 @@
 
         function finishTest() {
             if (!sessionQs.length || reviewMode) return;
-            setClosingGuard(false);
             clearInterval(timerId);
             let correct = 0, incorrect = 0, unanswered = 0;
             const topicBreakdown = {};
@@ -1849,19 +1815,14 @@
                 state.history.unshift(result);
                 state.history = state.history.slice(0, 30);
             }
-            bumpStreak();
+            state.profile.streak = Math.max(1, state.profile.streak + 1);
             reviewMode = true;
             saveState();
             navigateTo('results');
             showToast(sessionKind === 'mock' ? `Mock test yakunlandi: ${correct}/${total} — taxminiy Math score ${estScore}` : `Mashq yakunlandi: ${correct}/${total} to‘g‘ri`, 'success');
         }
 
-        function setClosingGuard(on) {
-            try { if (TG) (on ? TG.enableClosingConfirmation : TG.disableClosingConfirmation).call(TG); } catch (e) {}
-        }
-
         function exitTestToHome() {
-            setClosingGuard(false);
             clearInterval(timerId);
             navigateTo('home');
         }
